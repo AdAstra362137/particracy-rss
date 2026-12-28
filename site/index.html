@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Particracy feeds</title>
+<meta name="description" content="RSS feeds of political events in Particracy, by country and topic.">
+<link rel="alternate" type="application/rss+xml" title="Particracy: all countries" href="all.xml">
+<style>
+:root { color-scheme: light dark;
+  --bg: light-dark(#f6f7f5, #15191a); --card: light-dark(#fff, #1e2425); --ink: light-dark(#1b2324, #e6ebea);
+  --soft: light-dark(#566264, #9fadad); --line: light-dark(#d5dbd8, #354042); --accent: light-dark(#0b6158, #6fcbbd);
+  --on: light-dark(#fff, #10211f); --tint: light-dark(#e3f0ed, #20393a); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+main, header, footer { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 36px; padding-bottom: 20px; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-size: 1.1rem; margin: 0; }
+h3 { font-size: .85rem; font-weight: 600; color: var(--soft); margin: 16px 0 6px; }
+p { margin: 0; max-width: 68ch; }
+.soft { color: var(--soft); font-size: .9rem; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+.stack { display: grid; gap: 20px; min-width: 0; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+legend { font-size: 1.1rem; font-weight: 700; padding: 0; margin-bottom: 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { position: relative; }
+.chip input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+.chip span { display: block; padding: 7px 13px; border: 1px solid var(--line); border-radius: 8px; font-size: .95rem; }
+.chip input:hover + span { border-color: var(--accent); }
+.chip input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--on); }
+.chip input:focus-visible + span, button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+button { font: inherit; font-size: .9rem; padding: 7px 14px; border: 1px solid var(--accent); border-radius: 8px;
+  background: transparent; color: var(--accent); cursor: pointer; }
+button:hover { background: var(--tint); }
+button.main { background: var(--accent); color: var(--on); font-size: 1rem; padding: 10px 18px; }
+button.main:hover { opacity: .9; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { border-top: 1px solid var(--line); padding: 10px 0; }
+#feeds { max-height: 340px; overflow-y: auto; }
+#feeds li { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
+#feeds div { min-width: 0; }
+#feeds a { display: block; font-size: .85rem; overflow-wrap: anywhere; }
+a { color: var(--accent); }
+#latest { margin-top: 10px; }
+#latest a { overflow-wrap: anywhere; }
+footer { padding-top: 24px; padding-bottom: 40px; }
+@media (max-width: 760px) { .layout { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Particracy feeds</h1>
+  <p>Choose countries and topics, then add the feeds to an RSS reader to be told when something happens in the game.</p>
+  <p class="soft" id="status">Loading…</p>
+</header>
+<main class="layout">
+  <div class="stack">
+    <section><fieldset id="nations"><legend>Countries</legend></fieldset></section>
+    <section><fieldset id="topics"><legend>Topics</legend></fieldset></section>
+  </div>
+  <div class="stack">
+    <section>
+      <h2 id="count" aria-live="polite">Your feeds</h2>
+      <div class="actions">
+        <button class="main" id="opml">Download import file</button>
+        <button id="share">Copy link to this selection</button>
+      </div>
+      <p class="soft">The import file (OPML) adds every feed below to a reader in one step. To add a single feed, copy its address.</p>
+      <ul id="feeds" style="margin-top:14px"></ul>
+    </section>
+    <section>
+      <h2>Latest in this selection</h2>
+      <ul id="latest"></ul>
+    </section>
+  </div>
+</main>
+<footer class="soft">Unofficial. The data comes from the public API of <a href="https://ptr.zanz2.dev">the game site</a>.</footer>
+<script>
+const $ = id => document.getElementById(id);
+const make = (tag, props = {}, ...children) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+};
+const address = file => new URL(file, location.href.split("#")[0]).href;
+// An empty set means "all", so that countries added later are included.
+const chosen = { nations: new Set(), topics: new Set() };
+let data;
+
+function chip(group, slug, label) {
+  const input = make("input", { type: "checkbox", value: slug });
+  input.addEventListener("change", () => {
+    if (!slug) chosen[group].clear();
+    else if (input.checked) chosen[group].add(slug);
+    else chosen[group].delete(slug);
+    update();
+  });
+  return make("label", { className: "chip" }, input, make("span", { textContent: label }));
+}
+
+function feeds() {
+  const nations = data.nations.filter(n => chosen.nations.has(n.slug));
+  const topics = data.topics.filter(t => chosen.topics.has(t.slug));
+  if (!nations.length && !topics.length) return [{ title: "All countries, all topics", file: "all.xml" }];
+  if (!nations.length) return topics.map(t => ({ title: `${t.title}, all countries`, file: `global-${t.slug}.xml` }));
+  if (!topics.length) return nations.map(n => ({ title: `${n.name}, all topics`, file: `${n.slug}.xml` }));
+  return nations.flatMap(n => topics.map(t => ({ title: `${n.name}: ${t.title}`, file: `${n.slug}-${t.slug}.xml` })));
+}
+
+async function copy(button, text) {
+  const before = button.dataset.label ??= button.textContent;
+  try { await navigator.clipboard.writeText(text); button.textContent = "Copied"; }
+  catch { prompt("Copy this address:", text); }
+  setTimeout(() => { button.textContent = before; }, 1500);
+}
+
+function update() {
+  for (const group of ["nations", "topics"])
+    for (const input of $(group).querySelectorAll("input"))
+      input.checked = input.value ? chosen[group].has(input.value) : !chosen[group].size;
+  const parts = Object.entries(chosen).filter(([, set]) => set.size).map(([k, set]) => `${k}=${[...set].join(",")}`);
+  history.replaceState(null, "", parts.length ? "#" + parts.join("&") : location.pathname + location.search);
+
+  const list = feeds();
+  $("count").textContent = list.length === 1 ? "Your feed" : `Your ${list.length} feeds`;
+  $("feeds").replaceChildren(...list.map(f => {
+    const button = make("button", { textContent: "Copy" });
+    button.setAttribute("aria-label", `Copy the address of ${f.title}`);
+    button.addEventListener("click", () => copy(button, address(f.file)));
+    return make("li", {}, make("div", {}, f.title, make("a", { href: f.file, textContent: address(f.file) })), button);
+  }));
+
+  const names = new Set(data.nations.filter(n => chosen.nations.has(n.slug)).map(n => n.name));
+  const latest = data.latest.filter(e => (!names.size || names.has(e.nation))
+    && (!chosen.topics.size || chosen.topics.has(e.topic))).slice(0, 10);
+  $("latest").replaceChildren(...(latest.length ? latest.map(e => make("li", {},
+    make("a", { href: e.link, textContent: e.title }),
+    make("div", { className: "soft", textContent:
+      `${e.nation}, ${new Date(e.date).toLocaleDateString(undefined, { dateStyle: "medium" })}` })))
+    : [make("li", { className: "soft", textContent: "Nothing has happened here yet. The feed fills when something does." })]));
+}
+
+function readHash() {
+  const params = new URLSearchParams(location.hash.slice(1));
+  for (const group of ["nations", "topics"]) {
+    const valid = new Set(data[group].map(x => x.slug));
+    chosen[group] = new Set((params.get(group) || "").split(",").filter(x => valid.has(x)));
+  }
+  update();
+}
+
+$("opml").addEventListener("click", () => {
+  const esc = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+  const text = `<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0">\n<head><title>Particracy feeds</title></head>\n<body>\n`
+    + feeds().map(f => `<outline type="rss" text="${esc("Particracy: " + f.title)}" xmlUrl="${esc(address(f.file))}"/>\n`).join("")
+    + "</body>\n</opml>\n";
+  const url = URL.createObjectURL(new Blob([text], { type: "text/x-opml" }));
+  make("a", { href: url, download: "particracy-feeds.opml" }).click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+$("share").addEventListener("click", e => copy(e.currentTarget, location.href));
+
+fetch("feeds.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  data = d;
+  $("nations").append(make("div", { className: "chips" }, chip("nations", "", "All countries")));
+  for (const continent of [...new Set(d.nations.map(n => n.continent))].sort())
+    $("nations").append(make("h3", { textContent: continent }), make("div", { className: "chips" },
+      ...d.nations.filter(n => n.continent === continent).map(n => chip("nations", n.slug, n.name))));
+  $("topics").append(make("div", { className: "chips" }, chip("topics", "", "All topics"),
+    ...d.topics.map(t => chip("topics", t.slug, t.title))));
+  $("status").textContent = `Last checked ${new Date(d.checked).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}. In the game it was ${d.game_month}.`;
+  addEventListener("hashchange", readHash);
+  readHash();
+}).catch(() => { $("status").textContent = "The list of feeds could not be loaded. Reload the page to try again."; });
+</script>
+</body>
+</html>

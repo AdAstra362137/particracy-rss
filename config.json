@@ -1,0 +1,11 @@
+{
+  "nations": "all",
+  "category_feeds_for": "all",
+  "include_events": true,
+  "items_per_nation": 50,
+  "items_per_feed": 100,
+  "items_in_combined_feed": 200,
+  "pause_seconds": 1,
+  "refresh_hours": 4,
+  "base_url": ""
+}
