@@ -86,8 +86,438 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2026-12-29T13:37:31+00:00",
+"full_read": "2026-12-29T22:08:07+00:00",
 "entries": [
+{
+"nation": "Yerrawa",
+"title": "Ko Zin was named ဝန်ကြီး (Minister) of Navy",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-6568cbe6266e313f4b06cba9",
+"date": "2026-12-29T21:26:33.414323+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "Ko Zin was named ဝန်ကြီး (Minister) of Defence of the Republic",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-343c21974e7864363c3ca047",
+"date": "2026-12-29T21:26:29.541047+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "Bo Bo Myat was named ဝန်ကြီး (Minister) of Education, Culture and Youth",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-de83ef764cb30948e20fcee6",
+"date": "2026-12-29T21:26:26.368041+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "Ko Zin was named ဝန်ကြီး (Minister) of Peace, Demobilisation and the Reintegration of Former Combatants",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-fa2423739aa681dcb454431d",
+"date": "2026-12-29T21:26:23.582918+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "Thiri Phyu Hsu was named ဝန်ကြီး (Minister) of Constitutional Affairs, Justice and Fundamental Liberties",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-0c525757a4df43b4768b5640",
+"date": "2026-12-29T21:21:30.044915+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "Thiri Phyu Hsu was named ဝန်ကြီး (Minister) of Democratisation, National Reconciliation and Popular Consultation",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-9dada5979b25187bbf7b0983",
+"date": "2026-12-29T21:21:28.067866+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Defence of the Republic",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-0492907d57e58aae07a9c2b2",
+"date": "2026-12-29T21:16:45.078593+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Peace, Demobilisation and the Reintegration of Former Combatants",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-d75622c8171b0cfcc1f73dfe",
+"date": "2026-12-29T21:16:21.452667+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Navy",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-974f55d65555931a088d943b",
+"date": "2026-12-29T21:16:17.092510+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "Rafee Radi took office as ဝန်ကြီး (Minister) of Scientific Research and Technical Development",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-6f3f7c80995581663f56ce1c",
+"date": "2026-12-29T21:04:57.510116+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "Kaysone Sypaseuth took office as ဝန်ကြီး (Minister) of Popular Works, Posts and Communications",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-a77ab912666d24da78ce09a0",
+"date": "2026-12-29T21:04:54.308463+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Education, Culture and Youth",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-ab08f341e55896a3c035432e",
+"date": "2026-12-29T21:04:51.372642+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Constitutional Affairs, Justice and Fundamental Liberties",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-58dfc97886dd55cf79678120",
+"date": "2026-12-29T21:04:48.486253+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Democratisation, National Reconciliation and Popular Consultation",
+"lines": [
+"In-game date: May 5783",
+"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/16/government/363",
+"guid": "ptr-623e014069689c8755ad8cc8",
+"date": "2026-12-29T21:04:46.290404+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Died: Harald Kretschmann",
+"lines": [
+"In-game date: May 5783",
+"Progressive Partei | Progressieve Partij"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/13/political-figure/3087",
+"guid": "ptr-82dd20f6aacea07d8c52988e",
+"date": "2026-12-29T19:55:28.263917+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Bill failed: Forestry Devolution Act",
+"lines": [
+"In-game date: May 5783",
+"Proposed by Đảng Cộng Đồng Đại (Great Community Party)",
+"Seats: 209 yes, 266 no, 25 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4712",
+"guid": "ptr-d38270ac24505418c197ec08",
+"date": "2026-12-29T19:55:27.554212+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Died: Simon Dufour",
+"lines": [
+"In-game date: May 5783",
+"Parti National Progressiste"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/3/political-figure/1817",
+"guid": "ptr-8bb15f6946c8dee68aed659a",
+"date": "2026-12-29T19:55:24.088903+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Bill passed: Pélissier pour Tiralouse (II)",
+"lines": [
+"In-game date: May 5783",
+"Proposed by Parti libéral-socialiste",
+"Seats: 91 yes, 49 no, 11 abstaining",
+"Bill type: regional cabinet",
+"Region: Tiralouse"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/3/legislature/4731",
+"guid": "ptr-42b84114f99f1590e74b3491",
+"date": "2026-12-29T19:55:24.088903+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Bill passed: SVP-SEK Coalition",
+"lines": [
+"In-game date: May 5783",
+"Proposed by Sentrale Eenheids Kollektief",
+"Seats: 49 yes, 0 no, 40 abstaining",
+"Bill type: regional cabinet",
+"Region: Ijkpieland"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/8/legislature/4723",
+"guid": "ptr-c058c60403804f3285bf2622",
+"date": "2026-12-29T19:55:22.298364+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Died: Frank Lennartsson",
+"lines": [
+"In-game date: May 5783",
+"Davostag Återföds"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/5/political-figure/1013",
+"guid": "ptr-8e0d047c63c6417f2b75e3cf",
+"date": "2026-12-29T19:55:16.769806+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Died: Conelt Cowyl",
+"lines": [
+"In-game date: May 5783",
+"Workers Party of Beluzia (Partee Lught-obbree y Velooish)"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/1/political-figure/1024",
+"guid": "ptr-85e88b95b40a023b5158660e",
+"date": "2026-12-29T19:55:15.106307+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Head of state election #16: First round — runoff scheduled",
+"lines": [
+"In-game date: May 5783",
+"Turnout: 82.9%",
+"Candidates: 6"
+],
+"category": "Head of state election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/2/elections/751",
+"guid": "ptr-2d05a34e16a809671ef50c19",
+"date": "2026-12-29T19:55:11.560053+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Antimonopolgesetz",
+"lines": [
+"In-game date: May 5783",
+"Proposed by Team Liberaldemokraten",
+"Seats: 497 yes, 133 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4689",
+"guid": "ptr-ef916a8cdbbecd14f350e935",
+"date": "2026-12-29T19:55:10.529675+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Gesetz zur kontrollierten Abgabe von Freizeitdrogen",
+"lines": [
+"In-game date: May 5783",
+"Proposed by Die Grünen",
+"Seats: 569 yes, 61 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4663",
+"guid": "ptr-4537b3cec92bf07f27558522",
+"date": "2026-12-29T19:55:10.529675+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill failed: Gesetz zur kommunalen Wohnungslosenhilfe",
+"lines": [
+"In-game date: May 5783",
+"Proposed by Die Grünen",
+"Seats: 112 yes, 518 no, 0 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4662",
+"guid": "ptr-06a145a417e6cbcdb22ab5c5",
+"date": "2026-12-29T19:55:10.529675+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Gesetz zur Reform der Arzneimittelversorgung",
+"lines": [
+"In-game date: May 5783",
+"Proposed by Die Grünen",
+"Seats: 339 yes, 291 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4664",
+"guid": "ptr-0186e67af58518ab7484d61f",
+"date": "2026-12-29T19:55:10.529675+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Head of state election #3: Marko Astero elected in the runoff",
+"lines": [
+"In-game date: May 5783",
+"Turnout: 80.3%",
+"Candidates: 2"
+],
+"category": "Head of state election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/12/elections/750",
+"guid": "ptr-96d5b34bd64c86d41cdcec14",
+"date": "2026-12-29T19:55:02.899264+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Head of state election #2: First round — runoff scheduled",
+"lines": [
+"In-game date: May 5783",
+"Turnout: 83.1%",
+"Candidates: 6"
+],
+"category": "Head of state election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/17/elections/749",
+"guid": "ptr-a0e3235da88b4ec0adce5371",
+"date": "2026-12-29T19:55:02.878477+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Marc Cain took office as Minister of Health in Berkwaki",
+"lines": [
+"In-game date: April 5783",
+"Party: Progessive Party of Lodamun"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/17/government?region=118&cabinet=349",
+"guid": "ptr-9d222f7e861e3bd37d0d3cd1",
+"date": "2026-12-29T16:14:09.960885+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Shelley Jarvis took office as Minister of Finance in Berkwaki",
+"lines": [
+"In-game date: April 5783",
+"Party: Progessive Party of Lodamun"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/17/government?region=118&cabinet=349",
+"guid": "ptr-0c6c4db3ce65c4278b0a2782",
+"date": "2026-12-29T16:14:07.398664+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Curtis Osborne was named Minister of Education in Berkwaki",
+"lines": [
+"In-game date: April 5783",
+"Party: Lodamun Democratic Party"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/17/government?region=118&cabinet=349",
+"guid": "ptr-6fb7d011e359a28d087d93eb",
+"date": "2026-12-29T16:12:44.708266+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Norma Delacruz was named Minister of Infrastructure in Berkwaki",
+"lines": [
+"In-game date: April 5783",
+"Party: Lodamun Democratic Party"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/17/government?region=118&cabinet=349",
+"guid": "ptr-77c03cbcee7c0b65268bacd9",
+"date": "2026-12-29T16:12:43.305882+00:00"
+},
 {
 "nation": "Yerrawa",
 "title": "Bounmy Vongphachanh took office as ဝန်ကြီး (Minister) of National Air Force",
