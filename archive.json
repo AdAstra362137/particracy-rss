@@ -86,8 +86,564 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2026-12-29T07:22:02+00:00",
+"full_read": "2026-12-29T13:37:31+00:00",
 "entries": [
+{
+"nation": "Dundorf",
+"title": "Siegmund \"Sigi\" Kaltwasser took office as Minister of Interior and Relations with the Federal Government in Grozvic",
+"lines": [
+"In-game date: April 5783",
+"Party: Agrar Demokratische Union"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=40&cabinet=304",
+"guid": "ptr-70c593ef0ec2f6208c47d97a",
+"date": "2026-12-29T12:02:29.593096+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Died: Ursula Radnauer-Haslinger",
+"lines": [
+"In-game date: April 5783",
+"Agrar Demokratische Union",
+"Cause of death: car accident"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/7227",
+"guid": "ptr-2680d01ece894eaac1f8b2c3",
+"date": "2026-12-29T12:02:19.656348+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Bill failed: First Kimlienese Bill of Rights",
+"lines": [
+"In-game date: April 5783",
+"Proposed by Đảng Cộng Đồng Đại (Great Community Party)",
+"Seats: 209 yes, 78 no, 213 abstaining",
+"Bill type: constitutional"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4699",
+"guid": "ptr-8a9966c652369ae50a2e7e75",
+"date": "2026-12-29T11:55:28.049059+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Bill passed: Resolution On Presidential Impeachment",
+"lines": [
+"In-game date: April 5783",
+"Proposed by Đảng Các khu vực Kim Liên (Party of Regions)",
+"Seats: 430 yes, 25 no, 45 abstaining",
+"Roleplay"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4706",
+"guid": "ptr-76a16968d5567323a19c7dc4",
+"date": "2026-12-29T11:55:28.049059+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Bill passed: Act for a fair income tax",
+"lines": [
+"In-game date: April 5783",
+"Proposed by Groenparty",
+"Seats: 100 yes, 82 no, 18 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/8/legislature/4713",
+"guid": "ptr-b5bfbdde00980db0c7d0b11f",
+"date": "2026-12-29T11:55:25.902438+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Died: Andreas Konstantinidis",
+"lines": [
+"In-game date: April 5783",
+"{Ενωμένο Κομμουνιστικό Λαϊκό Κόμμα της Καλόπια} United Kalopian Communist People Party"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/1518",
+"guid": "ptr-80e46cece2074c41cff3ff63",
+"date": "2026-12-29T11:55:18.527237+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Died: Taariq al-Salem",
+"lines": [
+"In-game date: April 5783",
+"حرية النجد / Huriyat al-Najd / Γουαντούνι Ελευθερία / Wantuni Elefthería"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/678",
+"guid": "ptr-0afda73464bbe923e9bb4a84",
+"date": "2026-12-29T11:55:18.527237+00:00"
+},
+{
+"nation": "Luthori",
+"title": "Died: Abigail Russell",
+"lines": [
+"In-game date: April 5783",
+"Conservative and Nationalist Party"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/14/political-figure/3108",
+"guid": "ptr-eb267aa66ed4da3af82b405d",
+"date": "2026-12-29T11:55:17.621405+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Died: Aslac Breen",
+"lines": [
+"In-game date: April 5783",
+"True Church and Traditional Governance (Fior Agglish Reill Tradishon)"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/1/political-figure/3125",
+"guid": "ptr-3d7af4cade87e19e42381920",
+"date": "2026-12-29T11:55:11.652767+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Bundesgesetz zum Waldschutz",
+"lines": [
+"In-game date: April 5783",
+"Proposed by Dundorfischer Bürgerbund",
+"Seats: 516 yes, 114 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4700",
+"guid": "ptr-6ae54bc95919358587cb9212",
+"date": "2026-12-29T11:55:10.076588+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Head of state election #3: First round — runoff scheduled",
+"lines": [
+"In-game date: April 5783",
+"Turnout: 82.7%",
+"Candidates: 4"
+],
+"category": "Head of state election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/12/elections/747",
+"guid": "ptr-709c469c76a9c9d5366b1a0e",
+"date": "2026-12-29T11:55:02.842669+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Election #18",
+"lines": [
+"In-game date: April 5783",
+"275 seats contested",
+"Turnout: 83.9%",
+"Largest party: Folksfronten, 156 of 275 seats"
+],
+"category": "Election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/5/elections/748",
+"guid": "ptr-fe2b5e6692e9889b5613a44e",
+"date": "2026-12-29T11:55:02.695533+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Died: Asle Sígurdsson",
+"lines": [
+"In-game date: April 5783",
+"Sameinaði Þjóðarflokkur Skjöldunga"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/5/political-figure/3042",
+"guid": "ptr-ca3a4987a21a0a3c02075007",
+"date": "2026-12-29T11:55:02.695533+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Died: Svend Kær",
+"lines": [
+"In-game date: April 5783",
+"Förbund 62"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/5/political-figure/3700",
+"guid": "ptr-4806519b17fdfa52bf809406",
+"date": "2026-12-29T11:55:02.695533+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Quirin Eichhorn took office as Minister of Labour, Health and Social Services in Muzelstein",
+"lines": [
+"In-game date: March 5783",
+"Party: Agrar Demokratische Union"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=43&cabinet=301",
+"guid": "ptr-a7229f63a9bd079b87cc5db5",
+"date": "2026-12-29T11:41:08.693142+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Agrar Demokratische Union resigned from Bornholm-Ruwerthäler Government in Muzelstein",
+"lines": [
+"In-game date: March 5783"
+],
+"category": "Resigned from government",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=43&cabinet=301",
+"guid": "ptr-c7b8d9dab78fe865453b3bdc",
+"date": "2026-12-29T11:41:01.582375+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Frank Boll took office as Minister of Education, Science and Culture in Muzelstein",
+"lines": [
+"In-game date: March 5783",
+"Party: Agrar Demokratische Union"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=43&cabinet=301",
+"guid": "ptr-a7e80712061db352d094d536",
+"date": "2026-12-29T11:35:14.730780+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Aloisia Svec-Krombacher took office as Minister of Interior and Relations with the Federal Government in Oderveld",
+"lines": [
+"In-game date: March 5783",
+"Party: Agrar Demokratische Union"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=38&cabinet=306",
+"guid": "ptr-7c6eaee3815461979a09de96",
+"date": "2026-12-29T11:30:31.614281+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Retired: Hans-Dietrich Mittendrei",
+"lines": [
+"In-game date: March 5783",
+"Agrar Demokratische Union"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/7340",
+"guid": "ptr-0f25e4211212867742554319",
+"date": "2026-12-29T11:30:19.811757+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "CS took office as Délégué (Delegate) of Municipal and Intergovernmental Affairs in Meroix",
+"lines": [
+"In-game date: March 5783",
+"Party: Contrat Social"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/3/government?region=15&cabinet=351",
+"guid": "ptr-27c298a302210cc7c15bfd03",
+"date": "2026-12-29T10:37:57.711427+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Executive order issued: Executive Order 01/5783 \"Anti-Discrimination in Adoption\"",
+"lines": [
+"In-game date: March 5783",
+"Issued by Johanna Beidel"
+],
+"category": "Executive order issued",
+"section": "decrees",
+"link": "https://ptr.zanz2.dev/nation/13/legislature/4726",
+"guid": "ptr-e8434e132483b8d4a63f9f97",
+"date": "2026-12-29T07:51:47.511974+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Christiana Höfig was named Sekretär | Secretaris of Local Corporate Development in Kozaria",
+"lines": [
+"In-game date: March 5783",
+"Party: Demokratische Partei | Democratische Partij"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government?region=93&cabinet=367",
+"guid": "ptr-5700de56b71a0ba85de2fed1",
+"date": "2026-12-29T07:46:44.092337+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Amina Hehl was named Sekretär | Secretaris of Security & Police Matters in Kozaria",
+"lines": [
+"In-game date: March 5783",
+"Party: Demokratische Partei | Democratische Partij"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government?region=93&cabinet=367",
+"guid": "ptr-da1e1830e0a35890b38bb3ea",
+"date": "2026-12-29T07:46:42.721883+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Nadine Boeser was named Sekretär | Secretaris of Infrastructure in Kozaria",
+"lines": [
+"In-game date: March 5783",
+"Party: Demokratische Partei | Democratische Partij"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government?region=93&cabinet=367",
+"guid": "ptr-908ca1fd655add5ad3309b64",
+"date": "2026-12-29T07:46:41.566282+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Mandy Pergande was named Sekretär | Secretaris of Finance in Kozaria",
+"lines": [
+"In-game date: March 5783",
+"Party: Demokratische Partei | Democratische Partij"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government?region=93&cabinet=367",
+"guid": "ptr-4b590b48dff432eb8c417f57",
+"date": "2026-12-29T07:46:40.325440+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "DEM took office as Sekretär | Secretaris of Finance in Kozaria",
+"lines": [
+"In-game date: March 5783",
+"Party: Demokratische Partei | Democratische Partij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government?region=93&cabinet=367",
+"guid": "ptr-d3e719638dfdb1712037bfac",
+"date": "2026-12-29T07:35:03.212947+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "DEM took office as Sekretär | Secretaris of Infrastructure in Kozaria",
+"lines": [
+"In-game date: March 5783",
+"Party: Demokratische Partei | Democratische Partij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government?region=93&cabinet=367",
+"guid": "ptr-df80c2e6c7f934ef31a7845d",
+"date": "2026-12-29T07:35:01.808026+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "DEM took office as Sekretär | Secretaris of Security & Police Matters in Kozaria",
+"lines": [
+"In-game date: March 5783",
+"Party: Demokratische Partei | Democratische Partij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government?region=93&cabinet=367",
+"guid": "ptr-6eab0ca0cdec8b203517d371",
+"date": "2026-12-29T07:35:00.574290+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "DEM took office as Sekretär | Secretaris of Local Corporate Development in Kozaria",
+"lines": [
+"In-game date: March 5783",
+"Party: Demokratische Partei | Democratische Partij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government?region=93&cabinet=367",
+"guid": "ptr-4d18ce7439aa1404f75d44b1",
+"date": "2026-12-29T07:34:59.280211+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Giuseppina Kramer was designated Präsident in Vertretung | Waarnemend President",
+"lines": [
+"In-game date: March 5783",
+"Second Beidel Government",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Deputy designated",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-77290d3bab680c912bdf77db",
+"date": "2026-12-29T07:34:18.762354+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Dorothea Schottin took office as Minister of Infrastructural Maintenance",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-c6d2b5e2f7e02b3736a474aa",
+"date": "2026-12-29T07:33:17.271443+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Lidwina Radisch took office as Minister of Economy",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-94cdd1aec15d0e8ca38fe020",
+"date": "2026-12-29T07:33:15.752076+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Quinty Timmermans took office as Minister of Green Economy",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-6dd70510d57397fbe5e97938",
+"date": "2026-12-29T07:33:14.275351+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Gotthard Jessel took office as Minister of Civil and Financial Education",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-14e5ee2c647479499c4567a8",
+"date": "2026-12-29T07:33:12.776786+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Maryam Goyaerts van Waderle took office as Minister of Science",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-cb4300a1d8e34e3b6d6c902d",
+"date": "2026-12-29T07:33:11.353332+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Julius Veltman took office as Minister of Agriculture and Rural Affairs",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-5cfb46600a2a59b39d226071",
+"date": "2026-12-29T07:33:08.995748+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Friedemann Grein Groth took office as Minister of Health & Safety",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-aa1526679311356bb451a56b",
+"date": "2026-12-29T07:33:06.266783+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Robin Schwartsbach took office as Minister of Justice & Legal Affairs",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-6f78496400de6849069d031b",
+"date": "2026-12-29T07:33:04.581828+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Tycho Moet took office as Minister of Defence and the Navy",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-f9e59e41a97033ee038d6f8f",
+"date": "2026-12-29T07:33:03.159337+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Axel Adolph took office as Minister of Finance",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-cb35c96753e33b3532e1b30b",
+"date": "2026-12-29T07:33:01.610430+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Amber Merckx took office as Minister of Internal Affairs",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-adaa246b1b00b745e34e8ed8",
+"date": "2026-12-29T07:32:33.362855+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Giuseppina Kramer took office as Minister of Foreign Affairs",
+"lines": [
+"In-game date: March 5783",
+"Party: Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/13/government/366",
+"guid": "ptr-a25d61900f1249e10c2433cd",
+"date": "2026-12-29T07:32:28.102789+00:00"
+},
 {
 "nation": "Lodamun",
 "title": "Patricia Mae Henshaw was named Minister of Interior in Berkwaki",
