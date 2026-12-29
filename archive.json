@@ -86,8 +86,309 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2026-12-29T00:08:26+00:00",
+"full_read": "2026-12-29T07:22:02+00:00",
 "entries": [
+{
+"nation": "Lodamun",
+"title": "Patricia Mae Henshaw was named Minister of Interior in Berkwaki",
+"lines": [
+"In-game date: March 5783",
+"Party: Republican Party"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/17/government?region=118&cabinet=349",
+"guid": "ptr-9d6e8584496631bb48f7bc80",
+"date": "2026-12-29T05:25:57.338765+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Republicans took office as Minister of Interior in Berkwaki",
+"lines": [
+"In-game date: March 5783",
+"Party: Republican Party"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/17/government?region=118&cabinet=349",
+"guid": "ptr-bf9664d64577973ef2ae4a19",
+"date": "2026-12-29T05:24:33.336991+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Frederick Sayle took office as Minister of Interior in Bamburgh",
+"lines": [
+"In-game date: March 5783",
+"Party: Partee Aarloo Velooish | Beluzian Progressives"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/1/government?region=3&cabinet=312",
+"guid": "ptr-b85e0c5b4607f333edefca58",
+"date": "2026-12-29T04:17:02.836147+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Frederick Quale dismissed as Minister of Interior in Bamburgh by the Ard-Shirveishagh",
+"lines": [
+"In-game date: March 5783",
+"Dussen van Government",
+"Party: Federalists"
+],
+"category": "Dismissed from government",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/1/government?region=3&cabinet=312",
+"guid": "ptr-56608026d20e2a376cbb2447",
+"date": "2026-12-29T04:16:38.045419+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Regional executive elections",
+"lines": [
+"In-game date: March 5783",
+"1 regional executive elected."
+],
+"category": "Regional executive election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/13/elections/746/executives",
+"guid": "ptr-eecc2506bfe7428e4b05e77c",
+"date": "2026-12-29T03:55:23.645467+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Bill passed: Kozaria EE",
+"lines": [
+"In-game date: March 5783",
+"Kozaria: the assembly voted for an early election.",
+"Seats: 30 yes, 0 no, 0 abstaining",
+"Bill type: regional no confidence"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/13/legislature/4719",
+"guid": "ptr-83cf35f58c14b369e552558b",
+"date": "2026-12-29T03:55:23.645467+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Assembly election: Regional assembly elections",
+"lines": [
+"In-game date: March 5783",
+"Kozaria's assembly elected"
+],
+"category": "Assembly election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/13/elections/745/assemblies",
+"guid": "ptr-8325fefb1d4a21cd66a691f1",
+"date": "2026-12-29T03:55:23.645467+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Bill passed: Beidel Government II (VVP)",
+"lines": [
+"In-game date: March 5783",
+"Proposed by Vereinigte Volkspartei | Verenigde Volkspartij",
+"Seats: 226 yes, 223 no, 0 abstaining",
+"Bill type: cabinet"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/13/legislature/4720",
+"guid": "ptr-816954fd74e51e08fbfa9367",
+"date": "2026-12-29T03:55:23.645467+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Died: Aimée Kerstin Holmquist",
+"lines": [
+"In-game date: March 5783",
+"Popular Movement for Revitalisation • Folkrörelsen för Förnyelse"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/5/political-figure/3047",
+"guid": "ptr-82693394565b413839d237d3",
+"date": "2026-12-29T03:55:20.001163+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Died: Arno Schön",
+"lines": [
+"In-game date: March 5783",
+"Dundorfs Sozialdemokratische Partei"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/1289",
+"guid": "ptr-f5e66e7fdfc01af09ab7aaff",
+"date": "2026-12-29T03:55:17.038061+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: VASCANIA SANCTIONS RESOLUTION",
+"lines": [
+"In-game date: March 5783",
+"Proposed by Neue Dundorfische Zentrumspartei",
+"Seats: 569 yes, 61 no, 0 abstaining",
+"Roleplay"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4659",
+"guid": "ptr-f0ae7b77a2c74eb1d633b50a",
+"date": "2026-12-29T03:55:17.038061+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Klaus-Michael Wernecke was designated Vizekanzler(in)",
+"lines": [
+"In-game date: March 5783",
+"Tielbeeke Government",
+"Party: Team Liberaldemokraten"
+],
+"category": "Deputy designated",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government/365",
+"guid": "ptr-80a3983159ac6c13224f2f67",
+"date": "2026-12-29T03:55:17.038061+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill failed: Bundesmuttergesetz zur Förderung des nationalen Nachwuses",
+"lines": [
+"In-game date: March 5783",
+"Proposed by Dundorfischer Bürgerbund",
+"Seats: 82 yes, 548 no, 0 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4692",
+"guid": "ptr-732bae8c3f66178c0851cf29",
+"date": "2026-12-29T03:55:17.038061+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Tielbeeke Bundesregierung",
+"lines": [
+"In-game date: March 5783",
+"Proposed by Dundorfs Sozialdemokratische Partei",
+"Seats: 320 yes, 310 no, 0 abstaining",
+"Bill type: cabinet"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4691",
+"guid": "ptr-3590b0cf4ef4067a7682dc9c",
+"date": "2026-12-29T03:55:17.038061+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Bill failed: 12.5782 Regional Funding Allocation",
+"lines": [
+"In-game date: March 5783",
+"Proposed by Antaŭen Venetio",
+"Seats: 15 yes, 60 no, 0 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/12/legislature/4701",
+"guid": "ptr-0c073878351a206890ad2375",
+"date": "2026-12-29T03:55:10.006337+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Head of state election #14: Billy Collister elected in the runoff",
+"lines": [
+"In-game date: March 5783",
+"Turnout: 88.8%",
+"Candidates: 2"
+],
+"category": "Head of state election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/1/elections/744",
+"guid": "ptr-8fe569882459c4ace535d6ca",
+"date": "2026-12-29T03:55:02.438153+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Bill passed: Chacón Government",
+"lines": [
+"In-game date: March 5783",
+"Proposed by Partido Popular de Bailonan (Bailonan People's Party)",
+"Seats: 44 yes, 31 no, 0 abstaining",
+"Bill type: regional cabinet"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/1/legislature/4696",
+"guid": "ptr-5f3681fb4d6cf2ea0e70a686",
+"date": "2026-12-29T03:55:02.438153+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "Assembly election: Regional assembly elections",
+"lines": [
+"In-game date: March 5783",
+"9 assemblies elected"
+],
+"category": "Assembly election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/16/elections/735/assemblies",
+"guid": "ptr-247e304553b9dc4d4d212ce8",
+"date": "2026-12-29T03:55:02.326184+00:00"
+},
+{
+"nation": "Vanuku",
+"title": "Lukz Strhosíék was named Mnistr (Minister) of Horses, Agriculture and Fisheries",
+"lines": [
+"In-game date: February 5783",
+"Party: Aked Prta (Red Party)"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/7/government/353",
+"guid": "ptr-6cdbdc71a65123e147820ed6",
+"date": "2026-12-29T01:14:07.812811+00:00"
+},
+{
+"nation": "Vanuku",
+"title": "Genzi Kalkai was named Mnistr (Minister) of Social Affairs, Science and Technology",
+"lines": [
+"In-game date: February 5783",
+"Party: Aked Prta (Red Party)"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/7/government/353",
+"guid": "ptr-73cd357a6c2fdbc824f10f4e",
+"date": "2026-12-29T01:14:02.611053+00:00"
+},
+{
+"nation": "Vanuku",
+"title": "Flavz Obmé was named Mnistr (Minister) of Climate Policy and Nature",
+"lines": [
+"In-game date: February 5783",
+"Party: Aked Prta (Red Party)"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/7/government/353",
+"guid": "ptr-3c05292159bf23055ebb80eb",
+"date": "2026-12-29T01:13:56.198434+00:00"
+},
+{
+"nation": "Vanuku",
+"title": "Hynrk Skronores was named Mnistr (Minister) of the Interior and Tribal Affairs",
+"lines": [
+"In-game date: February 5783",
+"Party: Aked Prta (Red Party)"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/7/government/353",
+"guid": "ptr-2565c7926dad63fac1af4189",
+"date": "2026-12-29T01:13:42.680333+00:00"
+},
 {
 "nation": "Narikaton and Darnussia",
 "title": "Lily Rehorst took office as Sekretär | Secretaris of Finance in Nihaton",
@@ -640,7 +941,7 @@
 },
 {
 "nation": "Narikaton and Darnussia",
-"title": "Johanna Beidel resigned as Kanzler / Kanselier",
+"title": "Johanna Beidel resigned as Präsident | President",
 "lines": [
 "In-game date: January 5783",
 "Beidel Government",
