@@ -1,4 +1,93 @@
-[
+{
+"nations": [
+{
+"id": 1,
+"name": "Beluzia",
+"continent": "Artania"
+},
+{
+"id": 5,
+"name": "Davostag",
+"continent": "Macon"
+},
+{
+"id": 6,
+"name": "Dundorf",
+"continent": "Artania"
+},
+{
+"id": 4,
+"name": "Hulstria and Gao-Soto",
+"continent": "Dovani"
+},
+{
+"id": 11,
+"name": "Kalistan",
+"continent": "Seleya"
+},
+{
+"id": 2,
+"name": "Kalopia",
+"continent": "Majatra"
+},
+{
+"id": 15,
+"name": "Kimlien",
+"continent": "Dovani"
+},
+{
+"id": 17,
+"name": "Lodamun",
+"continent": "Seleya"
+},
+{
+"id": 14,
+"name": "Luthori",
+"continent": "Artania"
+},
+{
+"id": 13,
+"name": "Narikaton and Darnussia",
+"continent": "Artania"
+},
+{
+"id": 3,
+"name": "Rildanor",
+"continent": "Seleya"
+},
+{
+"id": 8,
+"name": "Saridan",
+"continent": "Seleya"
+},
+{
+"id": 9,
+"name": "Valruzia",
+"continent": "Seleya"
+},
+{
+"id": 7,
+"name": "Vanuku",
+"continent": "Majatra"
+},
+{
+"id": 10,
+"name": "Vascania",
+"continent": "Vascania"
+},
+{
+"id": 16,
+"name": "Yerrawa",
+"continent": "Dovani"
+},
+{
+"id": 12,
+"name": "Zardugal",
+"continent": "Majatra"
+}
+],
+"full_read": "2026-12-29T00:08:26+00:00",
+"entries": [
 {
 "nation": "Narikaton and Darnussia",
 "title": "Lily Rehorst took office as Sekretär | Secretaris of Finance in Nihaton",
@@ -34939,3 +35028,4 @@
 "date": "2026-07-08T12:00:00+00:00"
 }
 ]
+}
