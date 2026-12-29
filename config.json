@@ -6,6 +6,7 @@
   "items_per_feed": 100,
   "items_in_combined_feed": 200,
   "pause_seconds": 1,
-  "refresh_hours": 4,
+  "refresh_minutes": 15,
+  "full_read_hours": 4,
   "base_url": ""
 }

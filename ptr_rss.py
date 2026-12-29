@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
-"""Turn the public Particracy game API into RSS 2.0 feeds.
+"""Turn the public PT:R game API into RSS 2.0 feeds.
 
-Feeds: all nations, each nation, each category across all nations, and each
-category in each nation. site/index.html is the page for choosing among them.
+Feeds: all nations and each nation, as a whole, by category and by type within a
+category. site/index.html is the page for choosing among them.
 
-  python3 particracy_rss.py                 write the feeds to ./public once
-  python3 particracy_rss.py --serve 8000    also serve them at http://localhost:8000
-                                            and refresh every `refresh_hours`
+  python3 ptr_rss.py                 write the feeds to ./public once
+  python3 ptr_rss.py --serve 8000    also serve them at http://localhost:8000
+                                            and refresh every `refresh_minutes`
 
 Needs Python 3.9+ and no other packages. Settings are in config.json.
 Requests are made one at a time with a pause between them. The first refused or
 failed request ends the run, and the feeds from the previous run stay in place.
+After a refusal (403 or 429) no request is made for at least two hours.
+
+Most runs are quick: they read only the newest entries of each nation. Every
+`full_read_hours` a full run reads further back, because the API sorts entries by
+in-game month, so that a late entry can appear below newer ones.
 """
 import argparse, functools, hashlib, html, http.server, json, os, re, sys
 import threading, time, unicodedata, urllib.error, urllib.request
@@ -87,15 +92,65 @@ CATEGORIES = [
     ("people", "Deaths and retirements", "figure_*"),
     ("events", "World events", "event"),
 ]
+# Types within a category: name, title, and the entry labels they hold. For bills the
+# label is the bill type. An entry that matches nothing appears only under its category.
+TYPES = {
+    "elections": [
+        ("parliament", "Parliament", {"Election"}),
+        ("regional-assemblies", "Regional assemblies", {"Assembly election"}),
+        ("regional-executives", "Regional executives", {
+            "Regional executive election", "Regional executive runoff", "By-election scheduled"}),
+        ("head-of-state", "Head of state", {"Head of state election"}),
+        ("early", "Early election calls", {"Early election called", "Early election motion"})],
+    "bills": [
+        ("ordinary", "Ordinary bills", {"standard"}),
+        ("constitutional", "Constitutional amendments", {"constitutional"}),
+        ("cabinet", "Cabinet proposals", {"cabinet", "regional cabinet"}),
+        ("motions", "Early election and impeachment motions", {
+            "no confidence", "regional no confidence", "impeachment"}),
+        ("vetoes", "Vetoes and overrides", {"Veto", "veto override"})],
+    "decrees": [
+        ("executive-orders", "Executive orders", {
+            "Executive order issued", "Executive order repealed"}),
+        ("regional", "Regional decrees", {"Regional decree issued"})],
+    "government": [
+        ("formation", "Government formation", {
+            "Government appointed", "Formateur designated", "Formateur revoked"}),
+        ("ministers", "Ministers and deputies taking office", {
+            "Took office", "Minister named", "Deputy designated", "Deputy became head of government"}),
+        ("departures", "Resignations and dismissals", {
+            "Resigned from government", "Dismissed from government",
+            "Expelled from government", "Impeached"}),
+        ("confidence", "Confidence matters and partners", {
+            "Matter of confidence declared", "Matter of confidence retracted",
+            "Matter of confidence lapsed", "Confidence partner withdrew",
+            "Confidence partner expelled", "Confidence partners released"}),
+        ("regional", "Regional executives", {
+            "Regional executive resigned", "Regional executive appointed",
+            "Regional appointment confirmed", "Regional appointment rejected"})],
+    "parties": [
+        ("joint-lists", "Joint lists", {"Joint list formed", "Joined joint list",
+                                        "Left joint list", "Joint list dissolved"}),
+        ("dissolved", "Dissolved parties", {"Party dissolved"})],
+    "people": [("deaths", "Deaths", {"Died"}), ("retirements", "Retirements", {"Retired"})],
+}
 DEFAULTS = {"nations": "all", "category_feeds_for": "all", "include_events": True,
             "items_per_nation": 50, "items_per_feed": 100, "items_in_combined_feed": 200,
-            "pause_seconds": 1, "refresh_hours": 4, "base_url": ""}
+            "pause_seconds": 1, "refresh_minutes": 15,
+            "full_read_hours": 4, "base_url": ""}
 MONTHS = ("January February March April May June July August September "
           "October November December").split()
 
 
 class Stop(Exception):
     """The API refused or failed; end the run without touching the feeds."""
+
+
+class Refused(Stop):
+    """The API answered 403 or 429; leave it alone until the given time."""
+    def __init__(self, message, until):
+        super().__init__(message)
+        self.until = until
 
 
 class Api:
@@ -107,12 +162,17 @@ class Api:
             time.sleep(self.pause)
         self.count += 1
         request = urllib.request.Request(API + path, headers={
-            "User-Agent": "particracy-rss/1.0", "Accept": "application/json"})
+            "User-Agent": "ptr-rss/1.0", "Accept": "application/json"})
         try:
             with urllib.request.urlopen(request, timeout=30) as reply:
                 return json.load(reply)
         except urllib.error.HTTPError as e:
-            raise Stop(f"{path} answered {e.code}; retry-after: {e.headers.get('Retry-After')}")
+            if e.code in (403, 429):
+                after = e.headers.get("Retry-After") or ""
+                wait = max(7200, int(after) if after.isdigit() else 0)
+                raise Refused(f"{path} answered {e.code}",
+                              datetime.now(timezone.utc) + timedelta(seconds=wait))
+            raise Stop(f"{path} answered {e.code}")
         except (OSError, ValueError) as e:
             raise Stop(f"{path} failed: {e}")
 
@@ -123,6 +183,16 @@ def section_of(kind):
             if kind == p or (p.endswith("*") and kind.startswith(p[:-1])):
                 return name
     return "other"
+
+
+def type_of(entry):
+    label = entry["category"]
+    if label.startswith("Bill "):
+        label = next((x[11:] for x in entry["lines"] if x.startswith("Bill type: ")), "standard")
+    for name, _, labels in TYPES.get(entry["section"], []):
+        if label in labels:
+            return name
+    return ""
 
 
 def slug(name):
@@ -168,7 +238,7 @@ def link_for(nation_id, item):
 
 
 def guid(*parts):
-    return "particracy-" + hashlib.sha256("|".join(map(str, parts)).encode()).hexdigest()[:24]
+    return "ptr-" + hashlib.sha256("|".join(map(str, parts)).encode()).hexdigest()[:24]
 
 
 def real_date(month, clock):
@@ -178,6 +248,9 @@ def real_date(month, clock):
     ago = (clock["year"] - year) * 12 + clock["month"] - number
     tick = datetime.fromisoformat(clock["last_tick_at"].replace("Z", "+00:00"))
     return tick - timedelta(seconds=ago * clock["cadence_seconds"])
+
+
+RESULTS = ("Largest party: ", "Winner: ")
 
 
 def result_lines(row):
@@ -198,7 +271,7 @@ def result_lines(row):
     return []
 
 
-def activity_entry(nation, item, clock, results=None):
+def activity_entry(nation, item, clock):
     kind, extra = item["event_type"], item.get("extra") or {}
     label = LABELS.get(kind)
     if not label:
@@ -231,8 +304,6 @@ def activity_entry(nation, item, clock, results=None):
                       ("territory_name", "Region"), ("confidence_partners", "Confidence partners")):
         if extra.get(key) and str(extra[key]) not in detail:
             lines.append(f"{name}: {extra[key]}")
-    if kind == "election" or (kind.startswith("hos_") and kind.endswith("_resolved")):
-        lines += (results or {}).get(item.get("link_id"), [])
     if extra.get("is_roleplay") == "true":
         lines.append("Roleplay")
     # Names can be edited later, so the identity rests on ids wherever they exist.
@@ -290,12 +361,18 @@ def newest(entries, limit=None):
 
 
 def load_archive(path):
-    if not path.exists():
-        return {}
-    entries = json.loads(path.read_text(encoding="utf-8"))
+    """Entries by guid, and the state kept between runs."""
+    saved = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    state = saved if isinstance(saved, dict) else {"entries": saved}
+    entries = state.pop("entries", [])
     for e in entries:
         e["date"] = datetime.fromisoformat(e["date"])
-    return {e["guid"]: e for e in entries}
+    return {e["guid"]: e for e in entries}, state
+
+
+def save_archive(path, entries, state):
+    entries = [{**e, "date": e["date"].isoformat()} for e in newest(entries)]
+    write_file(path, json.dumps({**state, "entries": entries}, ensure_ascii=False, indent=0) + "\n")
 
 
 def write_file(path, text):
@@ -304,53 +381,85 @@ def write_file(path, text):
     os.replace(part, path)
 
 
+def read_api(api, config, archive, state, now):
+    """Read what is new into `archive`; return the followed nations and the game clock."""
+    full = (not state.get("full_read") or now - datetime.fromisoformat(state["full_read"])
+            >= timedelta(hours=config["full_read_hours"]))
+    if full:
+        state["nations"] = [{k: n.get(k) for k in ("id", "name", "continent")}
+                            for n in sorted(api.get("/nations"), key=lambda n: n["name"])]
+        state["full_read"] = now.isoformat(timespec="seconds")
+    nations = state["nations"]
+    known = {n["name"].lower() for n in nations}
+    wanted = known if config["nations"] == "all" else {w.lower() for w in config["nations"]}
+    for name in sorted(wanted - known):
+        print(f"note: '{name}' is not in the game API yet, skipped", file=sys.stderr)
+    nations = [n for n in nations if n["name"].lower() in wanted]
+    clock = api.get("/game-time")
+
+    new_votes = []
+    for n in nations:
+        seen = any(e["nation"] == n["name"] for e in archive.values())
+        size = config["items_per_nation"] if full or not seen else 10
+        for page in range(4):                       # stops at the first page with a known entry
+            reply = api.get(f"/nations/{n['id']}/recent-activity?limit={size}&offset={page * size}")
+            entries = [activity_entry(n, item, clock) for item in reply["items"]]
+            old = [archive.get(e["guid"]) for e in entries]
+            for entry, before in zip(entries, old):
+                if before:                          # keep a result found earlier
+                    entry["lines"] += [x for x in before["lines"] if x.startswith(RESULTS)
+                                       and x not in entry["lines"]]
+                elif entry["category"] in ("Election", "Head of state election"):
+                    new_votes.append(entry)
+                archive[entry["guid"]] = entry
+            if any(old) or (page + 1) * size >= reply["total"]:
+                break
+
+    if full or new_votes:
+        found = {}                                  # page 0 holds the newest two game years
+        for row in api.get("/world/elections/results?page=0")["rows"]:
+            election = row.get("election") or row.get("head_of_state") or {}
+            found[f"/elections/{election.get('election_id')}"] = result_lines(row)
+        for entry in archive.values():
+            if entry["category"] == "Election" or "elected in" in entry["title"] \
+                    or entry["title"].endswith(" elected"):
+                lines = found.get("/elections/" + entry["link"].rsplit("/", 1)[-1], [])
+                if entry["section"] == "elections" and lines:
+                    entry["lines"] = [x for x in entry["lines"] if not x.startswith(RESULTS)] + lines
+    if config["include_events"]:
+        names = {n["name"] for n in nations} | {"World"}
+        for event in api.get(f"/events/firings?limit={50 if full else 5}"):
+            entry = event_entry(event, clock)
+            if entry["nation"] in names:
+                archive.setdefault(entry["guid"], entry)
+    return nations, clock
+
+
 def build(config, out_dir, archive_path):
     config = {**DEFAULTS, **config}
     api = Api(max(1, config["pause_seconds"]))
-    archive = load_archive(archive_path)
-    first_run = not archive
-    nations = sorted(api.get("/nations"), key=lambda n: n["name"])
-    known = {n["name"].lower() for n in nations}
-    wanted = known if config["nations"] == "all" else {w.lower() for w in config["nations"]}
-    detailed = (wanted if config["category_feeds_for"] == "all"
+    archive, state = load_archive(archive_path)
+    now = datetime.now(timezone.utc)
+    if state.get("wait_until") and now < datetime.fromisoformat(state["wait_until"]):
+        print(f"the API refused an earlier run; no requests until {state['wait_until']}")
+        return
+    try:
+        nations, clock = read_api(api, config, archive, state, now)
+    except Refused as e:
+        archive, state = load_archive(archive_path)     # drop what this run changed
+        state["wait_until"] = e.until.isoformat(timespec="seconds")
+        save_archive(archive_path, archive.values(), state)
+        print(f"stopped: {e}; no requests until {state['wait_until']}")
+        return
+    state.pop("wait_until", None)
+    detailed = ({n["name"].lower() for n in nations} if config["category_feeds_for"] == "all"
                 else {name.lower() for name in config["category_feeds_for"]})
-    for name in sorted((wanted | detailed) - known):
-        print(f"note: '{name}' is not in the game API yet, skipped", file=sys.stderr)
-    nations = [n for n in nations if n["name"].lower() in wanted | detailed]
-    clock = api.get("/game-time")
-
-    results = {}                                # page 0 holds the newest two game years
-    for page in range(3 if first_run else 1):
-        for row in api.get(f"/world/elections/results?page={page}")["rows"]:
-            election = row.get("election") or row.get("head_of_state") or {}
-            results[election.get("election_id")] = result_lines(row)
-
-    size = config["items_per_nation"]
-    for n in nations:
-        seen = any(e["nation"] == n["name"] for e in archive.values())
-        # Nations with category feeds are read further back the first time.
-        pages = 4 if n["name"].lower() in detailed and not seen else 1
-        for page in range(pages):
-            reply = api.get(f"/nations/{n['id']}/recent-activity?limit={size}&offset={page * size}")
-            for item in reply["items"]:
-                entry = activity_entry(n, item, clock, results)
-                old = archive.get(entry["guid"])
-                if old and len(old["lines"]) > len(entry["lines"]):
-                    entry["lines"] = old["lines"]       # keep a result found earlier
-                archive[entry["guid"]] = entry
-            if (page + 1) * size >= reply["total"]:
-                break
     names = {n["name"] for n in nations}
-    if config["include_events"]:
-        for event in api.get("/events/firings?limit=50"):
-            entry = event_entry(event, clock)
-            if entry["nation"] in names | {"World"}:
-                archive.setdefault(entry["guid"], entry)
 
-    # Entries are kept between runs, so that a rare category is not pushed out by a busy one.
+    # Entries are kept between runs, so that a rare type is not pushed out by a busy one.
     keep, groups = [], {}
     for e in archive.values():
-        groups.setdefault((e["nation"], e["section"]), []).append(e)
+        groups.setdefault((e["nation"], e["section"], type_of(e)), []).append(e)
     for group in groups.values():
         keep += newest(group, config["items_per_feed"])
     shown = [e for e in keep if e["nation"] in names | {"World"}
@@ -359,29 +468,36 @@ def build(config, out_dir, archive_path):
     base = config["base_url"].rstrip("/")
     files, feeds = {}, []
 
-    def add(name, title, link, description, entries, show_nation, limit):
+    def add(name, title, link, description, entries, show_nation, limit, listed=True):
         file = f"{name}.xml"
         url = f"{base}/{file}" if base else ""
         files[file] = rss(title, link, description, newest(entries, limit), show_nation, url)
-        feeds.append((title, url or file, link))
+        if listed:                              # types are left out of feeds.opml
+            feeds.append((title, url or file, link))
+
+    def add_categories(prefix, place, link, entries, show_nation):
+        for key, title, _ in CATEGORIES:
+            own = [e for e in entries if e["section"] == key]
+            add(f"{prefix}-{key}", f"PT:R: {place}, {title}", link,
+                f"{title}: {place}", own, show_nation, limit)
+            for name, sub, _ in TYPES.get(key, []):
+                add(f"{prefix}-{key}-{name}", f"PT:R: {place}, {title}: {sub}", link,
+                    f"{title}, {sub}: {place}", [e for e in own if type_of(e) == name],
+                    show_nation, limit, listed=False)
 
     limit = config["items_per_feed"]
-    add("all", "Particracy: all nations", SITE, "Recent activity in every followed nation",
+    add("all", "PT:R: all nations", SITE, "Recent activity in every followed nation",
         shown, True, config["items_in_combined_feed"])
-    for key, title, _ in CATEGORIES:
-        add(f"global-{key}", f"Particracy: {title}, all nations", SITE,
-            f"{title} in every followed nation", [e for e in shown if e["section"] == key], True, limit)
+    add_categories("global", "all nations", SITE, shown, True)
     for n in sorted(nations, key=lambda n: n["name"].lower() not in detailed):
         name, link = n["name"], f"{SITE}/nation/{n['id']}"
         own = [e for e in shown if e["nation"] == name]
-        add(slug(name), f"Particracy: {name}", link, f"Recent activity in {name}", own, False, limit)
+        add(slug(name), f"PT:R: {name}", link, f"Recent activity in {name}", own, False, limit)
         if name.lower() in detailed:
-            for key, title, _ in CATEGORIES:
-                add(f"{slug(name)}-{key}", f"Particracy: {name}, {title}", link,
-                    f"{title} in {name}", [e for e in own if e["section"] == key], False, limit)
+            add_categories(slug(name), name, link, own, False)
     files["feeds.opml"] = "\n".join(
         ['<?xml version="1.0" encoding="UTF-8"?>', '<opml version="2.0">',
-         "<head><title>Particracy feeds</title></head>", "<body>"]
+         "<head><title>PT:R feeds</title></head>", "<body>"]
         + [f"<outline type=\"rss\" text={quoteattr(t)} xmlUrl={quoteattr(u)} htmlUrl={quoteattr(l)}/>"
            for t, u, l in feeds] + ["</body>", "</opml>", ""])
     # Data for the page: what can be chosen, and the newest entries of every kind.
@@ -390,8 +506,10 @@ def build(config, out_dir, archive_path):
         "game_month": game_date(clock["month_str"]),
         "nations": [{"name": n["name"], "slug": slug(n["name"]), "continent": n.get("continent") or "Other"}
                     for n in nations if n["name"].lower() in detailed],
-        "topics": [{"slug": key, "title": title} for key, title, _ in CATEGORIES],
-        "latest": [{"nation": e["nation"], "topic": e["section"], "title": e["title"],
+        "topics": [{"slug": key, "title": title,
+                    "types": [{"slug": name, "title": sub} for name, sub, _ in TYPES.get(key, [])]}
+                   for key, title, _ in CATEGORIES],
+        "latest": [{"nation": e["nation"], "topic": e["section"], "type": type_of(e), "title": e["title"],
                     "link": e["link"], "date": e["date"].isoformat()}
                    for e in newest([e for g in groups.values() for e in newest(g, 10)])
                    if e["nation"] in names],
@@ -401,9 +519,8 @@ def build(config, out_dir, archive_path):
     out_dir.mkdir(parents=True, exist_ok=True)
     for name, text in files.items():            # reached only if every request succeeded
         write_file(out_dir / name, text)
-    write_file(archive_path, json.dumps([{**e, "date": e["date"].isoformat()} for e in newest(keep)],
-                                        ensure_ascii=False, indent=0))
-    print(f"{len(feeds)} feeds, {len(shown)} entries, {api.count} requests")
+    save_archive(archive_path, keep, state)
+    print(f"{len(files) - 3} feeds, {len(shown)} entries, {api.count} requests")
 
 
 def main():
@@ -432,7 +549,7 @@ def main():
                 build(config, args.out, args.archive)
             except (Stop, OSError) as e:
                 print(f"stopped until the next refresh: {e}", file=sys.stderr)
-            time.sleep(max(1, config["refresh_hours"]) * 3600)
+            time.sleep(max(5, config["refresh_minutes"]) * 60)
     except KeyboardInterrupt:
         pass
 

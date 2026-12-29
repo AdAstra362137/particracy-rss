@@ -1,7 +1,7 @@
 name: Update feeds
 on:
   schedule:
-    - cron: "17 */4 * * *"   # game ticks fall at 04:00, 12:00 and 20:00 UTC
+    - cron: "2,17,32,47 * * * *"
   workflow_dispatch:
 concurrency:
   group: feeds
@@ -12,17 +12,22 @@ jobs:
       contents: write        # to save archive.json
     outputs:
       private: ${{ steps.repo.outputs.private }}
+      built: ${{ steps.feeds.outputs.built }}
     steps:
       - uses: actions/checkout@v6
       - name: Build the feeds
+        id: feeds
         run: |
           export FEED_BASE_URL="https://$GITHUB_REPOSITORY_OWNER.github.io/${GITHUB_REPOSITORY#*/}"
-          python3 particracy_rss.py --out public
+          python3 ptr_rss.py --out public
+          # Nothing is built while the script waits after a refusal by the API.
+          if [ -f public/index.html ]; then echo "built=true"; else echo "built=false"; fi >> "$GITHUB_OUTPUT"
       - id: repo                 # Pages needs a public repository on a free plan
         run: echo "private=$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" >> "$GITHUB_OUTPUT"
         env:
           GH_TOKEN: ${{ github.token }}
       - uses: actions/upload-pages-artifact@v4
+        if: steps.feeds.outputs.built == 'true'
         with:
           path: public
       - name: Save the archive of entries
@@ -36,7 +41,7 @@ jobs:
           git push
   deploy:
     needs: build
-    if: needs.build.outputs.private == 'false'
+    if: needs.build.outputs.private == 'false' && needs.build.outputs.built == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write

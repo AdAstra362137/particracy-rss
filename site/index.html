@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Particracy feeds</title>
-<meta name="description" content="RSS feeds of political events in Particracy, by country and topic.">
-<link rel="alternate" type="application/rss+xml" title="Particracy: all countries" href="all.xml">
+<title>PT:R feeds</title>
+<meta name="description" content="RSS feeds of political events in PT:R, by country and topic.">
+<link rel="alternate" type="application/rss+xml" title="PT:R: all countries" href="all.xml">
 <style>
 :root { color-scheme: light dark;
   --bg: light-dark(#f6f7f5, #15191a); --card: light-dark(#fff, #1e2425); --ink: light-dark(#1b2324, #e6ebea);
@@ -45,6 +45,9 @@ li { border-top: 1px solid var(--line); padding: 10px 0; }
 #feeds div { min-width: 0; }
 #feeds a { display: block; font-size: .85rem; overflow-wrap: anywhere; }
 a { color: var(--accent); }
+.types h3 { margin-top: 18px; }
+.types[hidden] { display: none; }
+.types .chip span { padding: 5px 11px; font-size: .88rem; }
 #latest { margin-top: 10px; }
 #latest a { overflow-wrap: anywhere; }
 footer { padding-top: 24px; padding-bottom: 40px; }
@@ -53,7 +56,7 @@ footer { padding-top: 24px; padding-bottom: 40px; }
 </head>
 <body>
 <header>
-  <h1>Particracy feeds</h1>
+  <h1>PT:R feeds</h1>
   <p>Choose countries and topics, then add the feeds to an RSS reader to be told when something happens in the game.</p>
   <p class="soft" id="status">Loading…</p>
 </header>
@@ -102,9 +105,44 @@ function chip(group, slug, label) {
   return make("label", { className: "chip" }, input, make("span", { textContent: label }));
 }
 
+// A topic is chosen whole ("elections") or by type ("elections.parliament").
+function topicChip(topic) {
+  const input = make("input", { type: "checkbox", value: topic.slug });
+  const types = topic.types.map(t => `${topic.slug}.${t.slug}`);
+  input.addEventListener("change", () => {
+    [topic.slug, ...types].forEach(x => chosen.topics.delete(x));
+    if (input.checked) chosen.topics.add(topic.slug);
+    update();
+  });
+  return make("label", { className: "chip" }, input, make("span", { textContent: topic.title }));
+}
+
+function typeRow(topic) {
+  const row = make("div", { className: "types" }, make("h3", { textContent: `${topic.title}: which types?` }));
+  row.dataset.topic = topic.slug;
+  const add = (value, label) => {
+    const input = make("input", { type: "checkbox", value });
+    input.addEventListener("change", () => {
+      const types = topic.types.map(t => `${topic.slug}.${t.slug}`);
+      if (value === topic.slug) types.forEach(x => chosen.topics.delete(x));
+      else if (input.checked) { chosen.topics.delete(topic.slug); chosen.topics.add(value); }
+      else chosen.topics.delete(value);
+      if (![topic.slug, ...types].some(x => chosen.topics.has(x))) chosen.topics.add(topic.slug);
+      update();
+    });
+    return make("label", { className: "chip" }, input, make("span", { textContent: label }));
+  };
+  row.append(make("div", { className: "chips" }, add(topic.slug, "All types"),
+    ...topic.types.map(t => add(`${topic.slug}.${t.slug}`, t.title))));
+  return row;
+}
+
 function feeds() {
   const nations = data.nations.filter(n => chosen.nations.has(n.slug));
-  const topics = data.topics.filter(t => chosen.topics.has(t.slug));
+  const topics = data.topics.flatMap(t => [
+    ...(chosen.topics.has(t.slug) ? [{ title: t.title, slug: t.slug }] : []),
+    ...t.types.filter(x => chosen.topics.has(`${t.slug}.${x.slug}`))
+      .map(x => ({ title: `${t.title}, ${x.title.toLowerCase()}`, slug: `${t.slug}-${x.slug}` }))]);
   if (!nations.length && !topics.length) return [{ title: "All countries, all topics", file: "all.xml" }];
   if (!nations.length) return topics.map(t => ({ title: `${t.title}, all countries`, file: `global-${t.slug}.xml` }));
   if (!topics.length) return nations.map(n => ({ title: `${n.name}, all topics`, file: `${n.slug}.xml` }));
@@ -122,6 +160,12 @@ function update() {
   for (const group of ["nations", "topics"])
     for (const input of $(group).querySelectorAll("input"))
       input.checked = input.value ? chosen[group].has(input.value) : !chosen[group].size;
+  for (const t of data.topics) {
+    const open = [...chosen.topics].some(x => x.split(".")[0] === t.slug);
+    document.querySelector(`#topics > .chips input[value="${t.slug}"]`).checked = open;
+    const row = document.querySelector(`.types[data-topic="${t.slug}"]`);
+    if (row) row.hidden = !open;
+  }
   const parts = Object.entries(chosen).filter(([, set]) => set.size).map(([k, set]) => `${k}=${[...set].join(",")}`);
   history.replaceState(null, "", parts.length ? "#" + parts.join("&") : location.pathname + location.search);
 
@@ -136,7 +180,7 @@ function update() {
 
   const names = new Set(data.nations.filter(n => chosen.nations.has(n.slug)).map(n => n.name));
   const latest = data.latest.filter(e => (!names.size || names.has(e.nation))
-    && (!chosen.topics.size || chosen.topics.has(e.topic))).slice(0, 10);
+    && (!chosen.topics.size || chosen.topics.has(e.topic) || chosen.topics.has(`${e.topic}.${e.type}`))).slice(0, 10);
   $("latest").replaceChildren(...(latest.length ? latest.map(e => make("li", {},
     make("a", { href: e.link, textContent: e.title }),
     make("div", { className: "soft", textContent:
@@ -147,7 +191,7 @@ function update() {
 function readHash() {
   const params = new URLSearchParams(location.hash.slice(1));
   for (const group of ["nations", "topics"]) {
-    const valid = new Set(data[group].map(x => x.slug));
+    const valid = new Set(data[group].flatMap(x => [x.slug, ...(x.types || []).map(t => `${x.slug}.${t.slug}`)]));
     chosen[group] = new Set((params.get(group) || "").split(",").filter(x => valid.has(x)));
   }
   update();
@@ -155,11 +199,11 @@ function readHash() {
 
 $("opml").addEventListener("click", () => {
   const esc = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
-  const text = `<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0">\n<head><title>Particracy feeds</title></head>\n<body>\n`
-    + feeds().map(f => `<outline type="rss" text="${esc("Particracy: " + f.title)}" xmlUrl="${esc(address(f.file))}"/>\n`).join("")
+  const text = `<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0">\n<head><title>PT:R feeds</title></head>\n<body>\n`
+    + feeds().map(f => `<outline type="rss" text="${esc("PT:R: " + f.title)}" xmlUrl="${esc(address(f.file))}"/>\n`).join("")
     + "</body>\n</opml>\n";
   const url = URL.createObjectURL(new Blob([text], { type: "text/x-opml" }));
-  make("a", { href: url, download: "particracy-feeds.opml" }).click();
+  make("a", { href: url, download: "ptr-feeds.opml" }).click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
 $("share").addEventListener("click", e => copy(e.currentTarget, location.href));
@@ -171,8 +215,8 @@ fetch("feeds.json").then(r => { if (!r.ok) throw new Error(r.status); return r.j
     $("nations").append(make("h3", { textContent: continent }), make("div", { className: "chips" },
       ...d.nations.filter(n => n.continent === continent).map(n => chip("nations", n.slug, n.name))));
   $("topics").append(make("div", { className: "chips" }, chip("topics", "", "All topics"),
-    ...d.topics.map(t => chip("topics", t.slug, t.title))));
-  $("status").textContent = `Last checked ${new Date(d.checked).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}. In the game it was ${d.game_month}.`;
+    ...d.topics.map(topicChip)), ...d.topics.filter(t => t.types.length).map(typeRow));
+  $("status").textContent = `Last checked ${new Date(d.checked).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}. In the game it was ${d.game_month}. New entries are looked for about every 15 minutes.`;
   addEventListener("hashchange", readHash);
   readHash();
 }).catch(() => { $("status").textContent = "The list of feeds could not be loaded. Reload the page to try again."; });
