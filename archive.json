@@ -86,8 +86,284 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2026-12-30T17:38:04+00:00",
+"full_read": "2026-12-30T22:59:07+00:00",
 "entries": [
+{
+"nation": "Hulstria and Gao-Soto",
+"title": "Nishi Yūsuki was named Minister | 大臣 (Minister) of Health and Wellbeing in Hilgar",
+"lines": [
+"In-game date: August 5783",
+"Party: 我々山となる | Wir Können ein Berg Sein"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/4/government?region=18&cabinet=330",
+"guid": "ptr-4753cf74bd90b4a894b0d015",
+"date": "2026-12-30T21:09:29.682873+00:00"
+},
+{
+"nation": "Hulstria and Gao-Soto",
+"title": "山 | Yama | WKBS took office as Minister | 大臣 (Minister) of Health and Wellbeing in Hilgar",
+"lines": [
+"In-game date: August 5783",
+"Party: 我々山となる | Wir Können ein Berg Sein"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/4/government?region=18&cabinet=330",
+"guid": "ptr-a5bace066d95c711733f0021",
+"date": "2026-12-30T21:04:13.302687+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Vuko Bakisto was named Sekretario of Infrastructure, Housing and Environment in Venetio",
+"lines": [
+"In-game date: April 5779",
+"Party: Cezaridemokratoj"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/12/government?region=88&cabinet=282",
+"guid": "ptr-226a3ec89eb2ef38518c9fac",
+"date": "2026-12-30T20:26:31.563453+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Viktoro Bohemio was named Sekretario of Finance and Economic Affairs in Venetio",
+"lines": [
+"In-game date: August 5783",
+"Party: Cezaridemokratoj"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/12/government?region=88&cabinet=282",
+"guid": "ptr-1ed737beb70fb4b44146e82a",
+"date": "2026-12-30T20:26:27.321381+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Died: Vanessa Couturier",
+"lines": [
+"In-game date: August 5783",
+"Droite souverainiste"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/3/political-figure/3465",
+"guid": "ptr-2eb8783db324e47f91e27a7c",
+"date": "2026-12-30T19:55:26.104631+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Đảng Các khu vực Kim Liên (Party of Regions) removed from Mạc Government — broke 1 agreement: Endorse Đảng Nhân dân (People's Party) for Head of State (from the first round)",
+"lines": [
+"In-game date: August 5783"
+],
+"category": "Expelled from government",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-757c6632fa617bfd73efda82",
+"date": "2026-12-30T19:55:22.899664+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Bill passed: Abolishing Segregation Act",
+"lines": [
+"In-game date: August 5783",
+"Proposed by Đảng Nhân dân (People's Party)",
+"Seats: 422 yes, 0 no, 78 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4758",
+"guid": "ptr-71f56dae9896b92e0db654be",
+"date": "2026-12-30T19:55:22.899664+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Bill passed: Constitutional Amendment on the Enshrined Rights of the Citizens of the State of Kimlien",
+"lines": [
+"In-game date: August 5783",
+"Proposed by Đảng Nhân dân (People's Party)",
+"Seats: 336 yes, 0 no, 164 abstaining",
+"Bill type: constitutional"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4757",
+"guid": "ptr-35e2c0828352cd116cfbfb73",
+"date": "2026-12-30T19:55:22.899664+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Head of state election #2: Cung Tung Thương elected",
+"lines": [
+"In-game date: August 5783",
+"Turnout: 84.3%",
+"Candidates: 2",
+"Winner: Cung Tung Thương (Đảng Nhân dân (People's Party)), 67.9% of the vote"
+],
+"category": "Head of state election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/15/elections/765",
+"guid": "ptr-08af60778dd40ebcc0607a32",
+"date": "2026-12-30T19:55:22.899664+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Bill failed: Art subsidies Devolution",
+"lines": [
+"In-game date: August 5783",
+"Proposed by Demokratische Partei | Democratische Partij",
+"Seats: 223 yes, 226 no, 0 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/13/legislature/4732",
+"guid": "ptr-21b94a559430071717190de3",
+"date": "2026-12-30T19:55:19.063315+00:00"
+},
+{
+"nation": "Hulstria and Gao-Soto",
+"title": "Died: Gotō Tetsuo",
+"lines": [
+"In-game date: August 5783",
+"我々山となる | Wir Können ein Berg Sein"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/4/political-figure/4363",
+"guid": "ptr-f8b01e45ff145be303b25bcf",
+"date": "2026-12-30T19:55:17.508080+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Bill passed: 05.5783 Domestic Agriculture Protection",
+"lines": [
+"In-game date: August 5783",
+"Proposed by Cezaridemokratoj",
+"Seats: 73 yes, 2 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/12/legislature/4753",
+"guid": "ptr-ff8723ae586cf8b72b856024",
+"date": "2026-12-30T19:55:13.548257+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Bill failed: 05.5783 Seasonal Agricultural Workers",
+"lines": [
+"In-game date: August 5783",
+"Proposed by Cezaridemokratoj",
+"Seats: 12 yes, 63 no, 0 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/12/legislature/4755",
+"guid": "ptr-aaebfd7ca52881800d8138a1",
+"date": "2026-12-30T19:55:13.548257+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Bill failed: 05.5783 Defence Industry Reform",
+"lines": [
+"In-game date: August 5783",
+"Proposed by Sendependuloj",
+"Seats: 17 yes, 58 no, 0 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/12/legislature/4754",
+"guid": "ptr-9329042f2d66f50913e4a450",
+"date": "2026-12-30T19:55:13.548257+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Died: John Deere",
+"lines": [
+"In-game date: August 5783",
+"Labour Party (Phartee Lught-obbree)"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/1/political-figure/2063",
+"guid": "ptr-56e65dbeb21d4e7cba942faa",
+"date": "2026-12-30T19:55:10.939398+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Bill passed: Progressive Government for Negunia II",
+"lines": [
+"In-game date: August 5783",
+"Proposed by Partee Aarloo Velooish | Beluzian Progressives",
+"Seats: 109 yes, 88 no, 12 abstaining",
+"Bill type: regional cabinet",
+"Region: Negunia"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/1/legislature/4721",
+"guid": "ptr-3ac398ef0057ca52e17cc860",
+"date": "2026-12-30T19:55:10.939398+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Assembly election: Regional assembly elections",
+"lines": [
+"In-game date: August 5783",
+"5 assemblies elected"
+],
+"category": "Assembly election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/2/elections/754/assemblies",
+"guid": "ptr-97fbaa08a59302ca729e2cde",
+"date": "2026-12-30T19:55:02.595159+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Bill passed: Aniketos Government",
+"lines": [
+"In-game date: August 5783",
+"Proposed by Καλοπία 5800(Kalopia 5800)",
+"Seats: 206 yes, 184 no, 9 abstaining",
+"Bill type: cabinet"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/2/legislature/4763",
+"guid": "ptr-974771eca5abc7d2d8675cb9",
+"date": "2026-12-30T19:55:02.595159+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Regional executive elections",
+"lines": [
+"In-game date: August 5783",
+"1 regional executive elected; 4 runoffs in October 5783."
+],
+"category": "Regional executive election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/2/elections/760/executives",
+"guid": "ptr-0264e40007c78e3306b2ea4b",
+"date": "2026-12-30T19:55:02.595159+00:00"
+},
+{
+"nation": "Luthori",
+"title": "Election #11",
+"lines": [
+"In-game date: August 5783",
+"546 seats contested",
+"Turnout: 87.2%",
+"Parties: 7",
+"Largest party: National Labour Party, 294 of 546 seats"
+],
+"category": "Election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/14/elections/759",
+"guid": "ptr-f56bbd17805e9efbee075224",
+"date": "2026-12-30T19:55:02.282492+00:00"
+},
 {
 "nation": "Narikaton and Darnussia",
 "title": "Bill passed: Homosexuality in the Military Law",
