@@ -86,8 +86,143 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2026-12-30T02:47:15+00:00",
+"full_read": "2026-12-30T09:59:27+00:00",
 "entries": [
+{
+"nation": "Dundorf",
+"title": "Retired: Torsten Kielholz",
+"lines": [
+"In-game date: June 5783",
+"Dundorfs Sozialdemokratische Partei"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/1475",
+"guid": "ptr-772eeaf1942da93c754028d5",
+"date": "2026-12-30T09:04:53.697854+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Retired: Bernhard Claus Karremans",
+"lines": [
+"In-game date: June 5783",
+"Dundorfs Sozialdemokratische Partei"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/2513",
+"guid": "ptr-1a29ee4fbd46ab3759b3003e",
+"date": "2026-12-30T09:04:41.664091+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Raphaël Bartetti was named Délégué (Delegate) of Housing and Development in Meroix",
+"lines": [
+"In-game date: June 5783",
+"Party: Parti républicain"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/3/government?region=15&cabinet=351",
+"guid": "ptr-72e576d9f239b8cb926c7eb3",
+"date": "2026-12-30T04:29:42.191169+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Bill passed: UFR 57 Surrogacy Adjustment Bill",
+"lines": [
+"In-game date: June 5783",
+"Proposed by Union Federale Radicale",
+"Seats: 269 yes, 39 no, 93 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/3/legislature/4688",
+"guid": "ptr-aec540c7a0949a0e065af3e4",
+"date": "2026-12-30T03:55:21.151682+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Bill passed: Wet op Betaalstaatbydrae (Payroll Contribution Act)",
+"lines": [
+"In-game date: June 5783",
+"Proposed by Sentrale Eenheids Kollektief",
+"Seats: 200 yes, 0 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/8/legislature/4730",
+"guid": "ptr-703d89af75a3c7e1cf5b20aa",
+"date": "2026-12-30T03:55:20.272904+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Bill failed: New Democratic Coalition with 3 parties",
+"lines": [
+"In-game date: June 5783",
+"Proposed by Δημοκρατικό Κόμμα Καλοπίας (Kalopian Democratic Party)",
+"Seats: 113 yes, 286 no, 0 abstaining",
+"Bill type: cabinet"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/2/legislature/4705",
+"guid": "ptr-4ef3642942c15573e6098436",
+"date": "2026-12-30T03:55:15.637111+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Died: Rune-Kåre Vestergaard",
+"lines": [
+"In-game date: June 5783"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/5/political-figure/1421",
+"guid": "ptr-26e93ae5a1b2ba1ffc4204c2",
+"date": "2026-12-30T03:55:12.387398+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Died: Björn Ekbom",
+"lines": [
+"In-game date: June 5783",
+"Socialdemokratiska-Ekologiska Partiet"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/5/political-figure/835",
+"guid": "ptr-0efd377f8d0f7bf602d78bfb",
+"date": "2026-12-30T03:55:12.387398+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Died: Marco Turnbull",
+"lines": [
+"In-game date: June 5783",
+"Civic Party of Beluzia"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/1/political-figure/893",
+"guid": "ptr-fa560ea7b8195855a179cddd",
+"date": "2026-12-30T03:55:07.211967+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Bill failed: Sheading Ministry Expansion",
+"lines": [
+"In-game date: June 5783",
+"Proposed by Partee Aarloo Velooish | Beluzian Progressives",
+"Seats: 232 yes, 206 no, 11 abstaining",
+"Bill type: constitutional"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/1/legislature/4693",
+"guid": "ptr-0d44a01d9c36cc3bed4e085b",
+"date": "2026-12-30T03:55:07.211967+00:00"
+},
 {
 "nation": "Saridan",
 "title": "Mehmet De Sousa was named Minister of Gesondheid (Health) in Ijkpieland",
