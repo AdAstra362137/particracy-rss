@@ -86,8 +86,47 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2026-12-29T22:08:07+00:00",
+"full_read": "2026-12-30T02:47:15+00:00",
 "entries": [
+{
+"nation": "Saridan",
+"title": "Mehmet De Sousa was named Minister of Gesondheid (Health) in Ijkpieland",
+"lines": [
+"In-game date: May 5783",
+"Party: Seridjan Volksparty"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/8/government?region=55&cabinet=368",
+"guid": "ptr-5703f17fcb058489d67f571c",
+"date": "2026-12-30T01:58:03.262375+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Candice de Jongh was named Minister of Vervoer (Transport) in Ijkpieland",
+"lines": [
+"In-game date: May 5783",
+"Party: Seridjan Volksparty"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/8/government?region=55&cabinet=368",
+"guid": "ptr-6661799081a66dae057ceea5",
+"date": "2026-12-30T01:58:00.220666+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Joint list formed: Joint Pagan List of Independent Candidates",
+"lines": [
+"In-game date: May 5783",
+"The Restored Ecofeudalist-Antinatalist Princely League and Neo-Idealist National Revolutionary Party of Lodamun have formed a joint list to contest elections together."
+],
+"category": "Joint list formed",
+"section": "parties",
+"link": "https://ptr.zanz2.dev/nation/17/list/64",
+"guid": "ptr-570d695ae2e5ec1cf6788629",
+"date": "2026-12-29T23:43:47.554028+00:00"
+},
 {
 "nation": "Yerrawa",
 "title": "Ko Zin was named ဝန်ကြီး (Minister) of Navy",
