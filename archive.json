@@ -86,8 +86,175 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2026-12-30T09:59:27+00:00",
+"full_read": "2026-12-30T17:38:04+00:00",
 "entries": [
+{
+"nation": "Narikaton and Darnussia",
+"title": "Bill passed: Homosexuality in the Military Law",
+"lines": [
+"In-game date: July 5783",
+"Proposed by Demokratische Partei | Democratische Partij",
+"Seats: 449 yes, 0 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/13/legislature/4728",
+"guid": "ptr-f21b2a34cf0cf7a5d7e76d63",
+"date": "2026-12-30T11:55:24.965947+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Bill failed: Modernization of Employment Act",
+"lines": [
+"In-game date: July 5783",
+"Proposed by Demokratische Partei | Democratische Partij",
+"Seats: 223 yes, 226 no, 0 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/13/legislature/4727",
+"guid": "ptr-76645090524fff4c9d1c5232",
+"date": "2026-12-30T11:55:24.965947+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Bill passed: Mining-Bureaucracy Decrease Act",
+"lines": [
+"In-game date: July 5783",
+"Proposed by Vereinigte Volkspartei | Verenigde Volkspartij",
+"Seats: 226 yes, 223 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/13/legislature/4729",
+"guid": "ptr-4541b915e77a27a5cb50fb8e",
+"date": "2026-12-30T11:55:24.965947+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "Bill passed: An Act for the Prosperity of the Cultivator and the Productive Nation",
+"lines": [
+"In-game date: July 5783",
+"Proposed by Coalition of Concerned Citizens – Overturned Bowl Movement – သပိတ်မှောက်လှုပ်ရှားမှု",
+"Seats: 63 yes, 45 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/16/legislature/4734",
+"guid": "ptr-f4b4a975f45871e1142e9a96",
+"date": "2026-12-30T11:55:21.369811+00:00"
+},
+{
+"nation": "Yerrawa",
+"title": "Bill passed: An Inaugural Act of the Jigme Government for the Restoration of the Dhamma and the Rights of the Monastic Order",
+"lines": [
+"In-game date: July 5783",
+"Proposed by Coalition of Concerned Citizens – Overturned Bowl Movement – သပိတ်မှောက်လှုပ်ရှားမှု",
+"Seats: 63 yes, 45 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/16/legislature/4733",
+"guid": "ptr-0aa89be9a6606bb8d0b83480",
+"date": "2026-12-30T11:55:21.369811+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Bill failed: Constitutional Motion on Regional Executive Term Limits",
+"lines": [
+"In-game date: July 5783",
+"Proposed by Nationella rättvisepartiet",
+"Seats: 152 yes, 94 no, 29 abstaining",
+"Bill type: constitutional"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/5/legislature/4666",
+"guid": "ptr-e782f1c4b6b605575c400b68",
+"date": "2026-12-30T11:55:18.716640+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Gesetzesänderung zur Wiederherstellung fairer Regeln für die Wahlkampffinanzierung (Gesetz zur Reform der Wahlkampffinanzierung)",
+"lines": [
+"In-game date: July 5783",
+"Proposed by Dundorfs Sozialdemokratische Partei",
+"Seats: 630 yes, 0 no, 0 abstaining",
+"Bill type: constitutional"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4626",
+"guid": "ptr-c7b25b3c6b9372bc14b907e9",
+"date": "2026-12-30T11:55:14.477076+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Died: Lyxandria Myraklis",
+"lines": [
+"In-game date: July 5783",
+"{Ενωμένο Κομμουνιστικό Λαϊκό Κόμμα της Καλόπια} United Kalopian Communist People Party"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/2160",
+"guid": "ptr-ca1dc98ec7d4933e4f98d593",
+"date": "2026-12-30T11:55:02.410001+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Head of state election #16: Theodore Dukakis elected in the runoff",
+"lines": [
+"In-game date: July 5783",
+"Turnout: 72.2%",
+"Candidates: 2"
+],
+"category": "Head of state election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/2/elections/752",
+"guid": "ptr-52f6571ff1c4d8335fc2d322",
+"date": "2026-12-30T11:55:02.410001+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Died: Dafni Mitropoulou",
+"lines": [
+"In-game date: July 5783",
+"Για τη Ζωή, την Ανθρωπότητα και την Ελευθερία - For Life, Humanity and Freedom"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/2263",
+"guid": "ptr-152fa66605c819ef3a47b73b",
+"date": "2026-12-30T11:55:02.410001+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Died: Cornelius di Gogol-Revidich",
+"lines": [
+"In-game date: July 5783",
+"The Restored Ecofeudalist-Antinatalist Princely League"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/17/political-figure/8032",
+"guid": "ptr-9dd1f5f8783d5934f05abc35",
+"date": "2026-12-30T11:55:02.272339+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Head of state election #2: Colleen Kerr elected in the runoff",
+"lines": [
+"In-game date: July 5783",
+"Turnout: 81.0%",
+"Candidates: 2"
+],
+"category": "Head of state election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/17/elections/753",
+"guid": "ptr-04e52bac52a878b23e644486",
+"date": "2026-12-30T11:55:02.272339+00:00"
+},
 {
 "nation": "Dundorf",
 "title": "Retired: Torsten Kielholz",
