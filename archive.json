@@ -86,8 +86,153 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2026-12-31T11:39:38+00:00",
+"full_read": "2026-12-31T19:05:11+00:00",
 "entries": [
+{
+"nation": "Rildanor",
+"title": "Left joint list: Rildanor se Réveille!",
+"lines": [
+"In-game date: October 5783",
+"Élan de Rildanor has left this joint list."
+],
+"category": "Left joint list",
+"section": "parties",
+"link": "https://ptr.zanz2.dev/nation/3/list/38",
+"guid": "ptr-a06d53cd7f6b76489592cde6",
+"date": "2026-12-31T17:12:18.154933+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Party dissolved: Élan de Rildanor",
+"lines": [
+"In-game date: October 5783",
+"Élan de Rildanor dissolved."
+],
+"category": "Party dissolved",
+"section": "parties",
+"link": "https://ptr.zanz2.dev/nation/3/party/55",
+"guid": "ptr-b69155164811c06b3e07d63d",
+"date": "2026-12-31T17:12:18.052800+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Niklas Bechtholdt resigned as Minister of Interior and Relations with the Federal Government in Dunlake",
+"lines": [
+"In-game date: October 5783",
+"Hoffmann Government",
+"Party: Dundorfs Sozialdemokratische Partei"
+],
+"category": "Resigned from government",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=37&cabinet=307",
+"guid": "ptr-a1b9e98fee10e304ea87a6f9",
+"date": "2026-12-31T12:39:27.590381+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Bill passed: Diaspora Franchise Security Act",
+"lines": [
+"In-game date: October 5783",
+"Proposed by Đảng Cộng Đồng Đại (Great Community Party)",
+"Seats: 209 yes, 188 no, 103 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4771",
+"guid": "ptr-18747ade5ee1718ec3de86c7",
+"date": "2026-12-31T11:55:27.409680+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Died: Donata Muristo",
+"lines": [
+"In-game date: October 5783",
+"Frakcio Teknokrata"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/12/political-figure/2647",
+"guid": "ptr-1a0c894b2b5d1c31e2b724ec",
+"date": "2026-12-31T11:55:22.433274+00:00"
+},
+{
+"nation": "Hulstria and Gao-Soto",
+"title": "Died: Naomi Hoffer",
+"lines": [
+"In-game date: October 5783",
+"Unionspartei | 連合党"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/4/political-figure/1447",
+"guid": "ptr-0a53819ac34e3be45d5d989f",
+"date": "2026-12-31T11:55:16.537005+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Died: Capucine Morel",
+"lines": [
+"In-game date: October 5783",
+"Parti Progressiste Conservateur"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/3/political-figure/2001",
+"guid": "ptr-2c7861b4517d89d4bb708cb9",
+"date": "2026-12-31T11:55:14.290784+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Died: Pierce Nash",
+"lines": [
+"In-game date: October 5783",
+"Partee Aarloo Velooish | Beluzian Progressives"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/1/political-figure/717",
+"guid": "ptr-a1890b09a02d7292deba4854",
+"date": "2026-12-31T11:55:12.690096+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Regional executive runoffs",
+"lines": [
+"In-game date: October 5783",
+"4 regional executives elected."
+],
+"category": "Regional executive runoff",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/2/elections/760/executives",
+"guid": "ptr-74c3e71f147628499227a88d",
+"date": "2026-12-31T11:55:02.568284+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Assembly election: Regional assembly elections",
+"lines": [
+"In-game date: October 5783",
+"7 assemblies elected"
+],
+"category": "Assembly election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/6/elections/766/assemblies",
+"guid": "ptr-57265372b9caae52c2d6bfe5",
+"date": "2026-12-31T11:55:02.378688+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Regional executive elections",
+"lines": [
+"In-game date: October 5783",
+"3 regional executives elected; 4 runoffs in November 5783."
+],
+"category": "Regional executive election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/6/elections/775/executives",
+"guid": "ptr-3ac594b44bf180fe6735b295",
+"date": "2026-12-31T11:55:02.378688+00:00"
+},
 {
 "nation": "Saridan",
 "title": "Bill failed: Wet op die Afskaffing van Verkoopsbelasting op Noodsaaklike Goedere",
