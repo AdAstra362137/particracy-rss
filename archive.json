@@ -86,8 +86,480 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2027-01-01T16:47:56+00:00",
+"full_read": "2027-01-01T22:39:54+00:00",
 "entries": [
+{
+"nation": "Kimlien",
+"title": "Đặng Sinh was named Bộ trưởng (Minister) of Nông nghiệp và Phát triển nông thôn (Agriculture and Rural Development)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-35cee5149abc9619faf1b0cf",
+"date": "2027-01-01T22:22:52.630915+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Chhun By was named Bộ trưởng (Minister) of Công nghiệp và Thương mại (Industry and Trade)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-fe492bf122e2e441ddc2b69d",
+"date": "2027-01-01T22:22:32.324191+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Vũ An was named Bộ trưởng (Minister) of Bộ Tài nguyên và Môi trường (Natural Resources and Environment)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-b6210804751493409fe6a9a9",
+"date": "2027-01-01T22:22:19.693268+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Tôn Lợi was named Bộ trưởng (Minister) of Giáo dục và Đào tạo (Education and Training)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-1d3e75f2a4074142f82a9657",
+"date": "2027-01-01T22:22:16.363356+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Ngụy Thơ was named Bộ trưởng (Minister) of Tài chính và Ngân khố  (Finance and Treasury)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-345cb2aea420c52cbf756283",
+"date": "2027-01-01T22:22:11.588223+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Hàn Quán was named Bộ trưởng (Minister) of Bộ Ngoại giao (Foreign Affairs)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-842607b5403be59bdecd902d",
+"date": "2027-01-01T22:22:06.591264+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "DKT took office as Bộ trưởng (Minister) of Bộ Ngoại giao (Foreign Affairs)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-81a107a2265f228b5a65bb39",
+"date": "2027-01-01T22:20:35.049144+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "DKT took office as Bộ trưởng (Minister) of Tài chính và Ngân khố  (Finance and Treasury)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-b990f56cbea6439065f50f78",
+"date": "2027-01-01T22:20:32.484577+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "DKT took office as Bộ trưởng (Minister) of Giáo dục và Đào tạo (Education and Training)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-9093b6d8314a5ddbdb67091e",
+"date": "2027-01-01T22:20:29.755797+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "DKT took office as Bộ trưởng (Minister) of Bộ Tài nguyên và Môi trường (Natural Resources and Environment)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-573096fdd6310bebd6c284f2",
+"date": "2027-01-01T22:20:27.053225+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "DKT took office as Bộ trưởng (Minister) of Công nghiệp và Thương mại (Industry and Trade)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-a8f7b0ea9c774df163ca2082",
+"date": "2027-01-01T22:20:24.333671+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "DKT took office as Bộ trưởng (Minister) of Nông nghiệp và Phát triển nông thôn (Agriculture and Rural Development)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Kinh tế (Economic Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-63bf93ca836188293533e615",
+"date": "2027-01-01T22:20:21.236404+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Đảng Nhân dân (People's Party) resigned from Mạc Government",
+"lines": [
+"In-game date: February 5784"
+],
+"category": "Resigned from government",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-83545c020ef70d7ab6259675",
+"date": "2027-01-01T22:18:46.284314+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Nham Trinh Đỡ Đần took office as Bộ trưởng (Minister) of Thanh tra Chính phủ (Inspector-General of the Government Inspectorate)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Nhân dân (People's Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-d911339889179a6246827f87",
+"date": "2027-01-01T22:09:28.586811+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Hàn Hợp took office as Bộ trưởng (Minister) of Văn hóa, Thể thao và Du lịch (Culture, Sports and Tourism)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Nhân dân (People's Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-846d039ed739436e0902b0c6",
+"date": "2027-01-01T22:09:23.615148+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Trác Khoa Xuân took office as Bộ trưởng (Minister) of Nông nghiệp và Phát triển nông thôn (Agriculture and Rural Development)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Nhân dân (People's Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-4dd337e717d04b12f0136285",
+"date": "2027-01-01T22:09:16.463939+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Vương Nga took office as Bộ trưởng (Minister) of Khoa học và Công nghệ (Science and Technology)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Nhân dân (People's Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-c0b1c6cf758760b4c2145cbd",
+"date": "2027-01-01T22:09:07.668651+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Ngụy Ngọc Đình took office as Bộ trưởng (Minister) of Bộ Tài nguyên và Môi trường (Natural Resources and Environment)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Nhân dân (People's Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-2c31db8199d3db53a0cde9d6",
+"date": "2027-01-01T22:08:57.475286+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Lữ Trinh took office as Bộ trưởng (Minister) of Giáo dục và Đào tạo (Education and Training)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Nhân dân (People's Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-4bef918a181d8c4ae0cde94f",
+"date": "2027-01-01T22:08:48.978810+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Lại Cảnh took office as Bộ trưởng (Minister) of Sức khỏe và Thể chất (Health and Wellbeing)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Nhân dân (People's Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-347f6daf7a8281ddb5a56745",
+"date": "2027-01-01T22:08:03.096486+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Đoàn Hữu Phi took office as Bộ trưởng (Minister) of Tài chính và Ngân khố  (Finance and Treasury)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Nhân dân (People's Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-24dbb68e34d490c61cb8ab56",
+"date": "2027-01-01T22:07:55.870526+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Lý Lương took office as Bộ trưởng (Minister) of Các vấn đề sắc tộc và tôn giáo (Ethnic and Religious Affairs)",
+"lines": [
+"In-game date: February 5784",
+"Party: Đảng Nhân dân (People's Party)"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-4feda83c31af2bfe94fbf7b0",
+"date": "2027-01-01T22:07:49.287875+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Đảng Cộng Đồng Đại (Great Community Party) dismissed from Mạc Government by the head of government",
+"lines": [
+"In-game date: February 5784"
+],
+"category": "Dismissed from government",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/15/government/346",
+"guid": "ptr-555c3f8dc2c4b15d6d357503",
+"date": "2027-01-01T22:07:22.919127+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Executive order issued: Decree 1/84 on the Public Education System",
+"lines": [
+"In-game date: February 5784",
+"Issued by Cung Tung Thương"
+],
+"category": "Executive order issued",
+"section": "decrees",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4799",
+"guid": "ptr-be9c81af3ecfba0a6d64a520",
+"date": "2027-01-01T22:00:04.183108+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Republican Party resigned from Williams Government",
+"lines": [
+"In-game date: February 5784"
+],
+"category": "Resigned from government",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/17/government/302",
+"guid": "ptr-b94ce3bcba06cad205969f19",
+"date": "2027-01-01T22:00:00.741514+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Regional decree issued: Stadtentwicklungsgesetz",
+"lines": [
+"In-game date: February 5784",
+"Issued by Niklas Bechtholdt for Dunlake"
+],
+"category": "Regional decree issued",
+"section": "decrees",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4798",
+"guid": "ptr-a7067c4419bf269f85f147ff",
+"date": "2027-01-01T21:17:51.435772+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Died: Vasiliki Katsaride",
+"lines": [
+"In-game date: February 5784",
+"Πράσινο Προοδευτικό Κόμμα Καλοπίας (Green Progressive Party of Kalopia)"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/3213",
+"guid": "ptr-ef0ae51662c978a5fc4d68bf",
+"date": "2027-01-01T19:55:19.203955+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Bill passed: Epéktasi tou Nómou gia tis Epilogés Dikastikís Epivolís Poinón (Expand Judicial Sentencing Options Act)",
+"lines": [
+"In-game date: February 5784",
+"Proposed by Fýlakes ton Paradosiakón mas Axión (Guardians of our Traditional Values)",
+"Seats: 241 yes, 56 no, 102 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/2/legislature/4760",
+"guid": "ptr-ca0326e473e9ecf22202af24",
+"date": "2027-01-01T19:55:19.203955+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Bill passed: Communist-Tradional Coalition",
+"lines": [
+"In-game date: February 5784",
+"Proposed by Fýlakes ton Paradosiakón mas Axión (Guardians of our Traditional Values)",
+"Seats: 64 yes, 17 no, 20 abstaining",
+"Bill type: regional cabinet",
+"Region: Sessold"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/2/legislature/4779",
+"guid": "ptr-b663917cbb0cf8010e73918b",
+"date": "2027-01-01T19:55:19.203955+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Bill passed: UKCPP-FPA coalition",
+"lines": [
+"In-game date: February 5784",
+"Proposed by Fýlakes ton Paradosiakón mas Axión (Guardians of our Traditional Values)",
+"Seats: 80 yes, 0 no, 21 abstaining",
+"Bill type: regional cabinet",
+"Region: Siphina"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/2/legislature/4775",
+"guid": "ptr-7e97f00ba3c935a347075d24",
+"date": "2027-01-01T19:55:19.203955+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Bill failed: Thallasa Government Proposal of 5783",
+"lines": [
+"In-game date: February 5784",
+"Proposed by Πράσινο Προοδευτικό Κόμμα Καλοπίας (Green Progressive Party of Kalopia)",
+"Seats: 55 yes, 43 no, 23 abstaining",
+"Bill type: regional cabinet",
+"Region: Thallasa"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/2/legislature/4783",
+"guid": "ptr-3c301c69542ba2ef9eb7d217",
+"date": "2027-01-01T19:55:19.203955+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Bill failed: Early Elections Bill",
+"lines": [
+"In-game date: February 5784",
+"Proposed by Nouveau Front Populaire",
+"Seats: 132 yes, 112 no, 157 abstaining",
+"Bill type: no confidence"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/3/legislature/4784",
+"guid": "ptr-acb78e3dfb1d41b25afcb7ce",
+"date": "2027-01-01T19:55:18.165056+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Zita II",
+"lines": [
+"In-game date: February 5784",
+"Proposed by Agrar Demokratische Union",
+"Seats: 53 yes, 12 no, 0 abstaining",
+"Bill type: regional cabinet",
+"Region: Muzelstein"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4789",
+"guid": "ptr-2572d34d13a54d4dd2d53430",
+"date": "2027-01-01T19:55:08.052489+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Julstochische Zentristische und Demokratische Regierung",
+"lines": [
+"In-game date: February 5784",
+"Proposed by Julstochische Soziale Union",
+"Seats: 47 yes, 38 no, 0 abstaining",
+"Bill type: regional cabinet"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4790",
+"guid": "ptr-1b614a11f86ca869cbb10281",
+"date": "2027-01-01T19:55:08.052489+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: 2nd Stadlbauer",
+"lines": [
+"In-game date: February 5784",
+"Proposed by Agrar Demokratische Union",
+"Seats: 45 yes, 40 no, 0 abstaining",
+"Bill type: regional cabinet",
+"Region: Grozvic"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4788",
+"guid": "ptr-15d57fe656dca9273184df9e",
+"date": "2027-01-01T19:55:08.052489+00:00"
+},
 {
 "nation": "Kalopia",
 "title": "Retired: Konstantinos Zaxaridis",
@@ -9819,6 +10291,19 @@
 "date": "2026-12-20T11:17:32.058586+00:00"
 },
 {
+"nation": "Kimlien",
+"title": "Executive order repealed: Decree 1/80 on No to Defamation and Protection for those who suffer from it",
+"lines": [
+"In-game date: February 5784",
+"Repealed by Cung Tung Thương"
+],
+"category": "Executive order repealed",
+"section": "decrees",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4543",
+"guid": "ptr-0235c9680748ace305b592c2",
+"date": "2026-12-20T11:17:32.058586+00:00"
+},
+{
 "nation": "Hulstria and Gao-Soto",
 "title": "Regional decree issued: Budenlarer Privatschulreform | ブーデンラーの私学改革 (Budenlar Charter School Reform)",
 "lines": [
@@ -16510,6 +16995,19 @@
 "section": "decrees",
 "link": "https://ptr.zanz2.dev/nation/15/legislature/4336",
 "guid": "ptr-b512b5aff6f30dd25b890e0b",
+"date": "2026-12-12T15:02:11.342804+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Executive order repealed: Decree 1/79 for the Reform of the Educational System",
+"lines": [
+"In-game date: February 5784",
+"Repealed by Cung Tung Thương"
+],
+"category": "Executive order repealed",
+"section": "decrees",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4336",
+"guid": "ptr-64b5a737d27be09d933d4b78",
 "date": "2026-12-12T15:02:11.342804+00:00"
 },
 {
