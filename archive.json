@@ -86,8 +86,246 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2027-01-01T08:02:15+00:00",
+"full_read": "2027-01-01T16:47:56+00:00",
 "entries": [
+{
+"nation": "Kalopia",
+"title": "Retired: Konstantinos Zaxaridis",
+"lines": [
+"In-game date: January 5784",
+"Δημοκρατικό Κόμμα Καλοπίας (Kalopian Democratic Party)"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/3194",
+"guid": "ptr-8472177cf262971ca2fdc59f",
+"date": "2027-01-01T14:57:28.443565+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Bill failed: Labor and Economic Democratization Act",
+"lines": [
+"In-game date: January 5784",
+"Proposed by Đảng Cộng Đồng Đại (Great Community Party)",
+"Seats: 45 yes, 164 no, 291 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4785",
+"guid": "ptr-6ac3d8424bc583822e2f9e96",
+"date": "2027-01-01T11:55:23.300238+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Bill failed: Repeal of Decree 1/80",
+"lines": [
+"In-game date: January 5784",
+"Proposed by Đảng Cộng Đồng Đại (Great Community Party)",
+"Seats: 45 yes, 164 no, 291 abstaining",
+"Bill type: eo repeal"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4786",
+"guid": "ptr-23d459d68eae04525f5c4532",
+"date": "2027-01-01T11:55:23.300238+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Bill failed: PHARMA Act",
+"lines": [
+"In-game date: January 5784",
+"Proposed by Partij van Werkende Mensen",
+"Seats: 0 yes, 182 no, 18 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/8/legislature/4782",
+"guid": "ptr-b771efc0c7a08c45f6a35a4f",
+"date": "2027-01-01T11:55:19.430866+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Bill passed: Anti-Violence Incitement Speech Act",
+"lines": [
+"In-game date: January 5784",
+"Proposed by Partij van Werkende Mensen",
+"Seats: 100 yes, 82 no, 18 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/8/legislature/4781",
+"guid": "ptr-afd8f56ccd084335ae79488c",
+"date": "2027-01-01T11:55:19.430866+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Died: Lindsey Burnham",
+"lines": [
+"In-game date: January 5784",
+"Liberale Staatsparty"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/8/political-figure/1798",
+"guid": "ptr-67fed07d817d9ddb2d10006b",
+"date": "2027-01-01T11:55:19.430866+00:00"
+},
+{
+"nation": "Kalistan",
+"title": "Election #7",
+"lines": [
+"In-game date: January 5784",
+"79 seats contested",
+"Turnout: 85.3%",
+"Parties: 3",
+"Largest party: Institutional Party of Kalistan - Orthodox, 37 of 79 seats (3 short of a majority)"
+],
+"category": "Election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/11/elections/788",
+"guid": "ptr-416bc4fa3bcf52a5fd214422",
+"date": "2027-01-01T11:55:17.671434+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Bechtholdt Landesregierung",
+"lines": [
+"In-game date: January 5784",
+"Proposed by Dundorfs Sozialdemokratische Partei",
+"Seats: 102 yes, 15 no, 84 abstaining",
+"Bill type: regional cabinet",
+"Region: Dunlake"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4778",
+"guid": "ptr-f497a17204d0289d10a724df",
+"date": "2027-01-01T11:55:13.655537+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Neugebauer Landesregierung",
+"lines": [
+"In-game date: January 5784",
+"Proposed by Dundorfs Sozialdemokratische Partei",
+"Seats: 81 yes, 20 no, 60 abstaining",
+"Bill type: regional cabinet",
+"Region: Chontalen"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4791",
+"guid": "ptr-c0ef456e8a050631f66527e6",
+"date": "2027-01-01T11:55:13.655537+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Stadtregierung Mauerhofer II – Dunburg",
+"lines": [
+"In-game date: January 5784",
+"Proposed by Die Grünen",
+"Seats: 49 yes, 0 no, 24 abstaining",
+"Bill type: regional cabinet",
+"Region: Dunburg"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4795",
+"guid": "ptr-05889e9e8b028a25b634ab5f",
+"date": "2027-01-01T11:55:13.655537+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Died: Zafiro Surfungo",
+"lines": [
+"In-game date: January 5784",
+"Frakcio Socireformista"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/12/political-figure/2654",
+"guid": "ptr-f6a456ee16d0899dbef5029e",
+"date": "2027-01-01T11:55:10.647369+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Died: Timo Samuelsson",
+"lines": [
+"In-game date: January 5784",
+"Popular Movement for Revitalisation • Folkrörelsen för Förnyelse"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/5/political-figure/4903",
+"guid": "ptr-4a9b7e59645a286ad747144c",
+"date": "2027-01-01T11:55:07.503284+00:00"
+},
+{
+"nation": "Luthori",
+"title": "Died: Christopher McLachlan",
+"lines": [
+"In-game date: January 5784",
+"National Labour Party"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/14/political-figure/4577",
+"guid": "ptr-0a0923c6669ccc56849aa896",
+"date": "2027-01-01T11:55:07.333373+00:00"
+},
+{
+"nation": "Hulstria and Gao-Soto",
+"title": "Died: Bastian Kanner",
+"lines": [
+"In-game date: January 5784",
+"Konservative Volkspartei| 保守人民党"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/4/political-figure/530",
+"guid": "ptr-434fec1ea30d5282fc6f7500",
+"date": "2027-01-01T11:55:02.887789+00:00"
+},
+{
+"nation": "Hulstria and Gao-Soto",
+"title": "Died: Oda Masaaki",
+"lines": [
+"In-game date: January 5784",
+"Hulsterreich Landbund | 農村連合"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/4/political-figure/1105",
+"guid": "ptr-2d1c752a0a0f2e4921904229",
+"date": "2027-01-01T11:55:02.887789+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Retired: Caoimhín Vilar",
+"lines": [
+"In-game date: January 5784",
+"Partee Aarloo Velooish | Beluzian Progressives"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/1/political-figure/1250",
+"guid": "ptr-55ef7db717faa0de1c23c99c",
+"date": "2027-01-01T11:55:02.561924+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Joined joint list: Rildanor se Réveille!",
+"lines": [
+"In-game date: December 5783",
+"Parti Progressiste Conservateur has joined this joint list."
+],
+"category": "Joined joint list",
+"section": "parties",
+"link": "https://ptr.zanz2.dev/nation/3/list/38",
+"guid": "ptr-9b945d575cdf93c3ee51730e",
+"date": "2027-01-01T11:23:42.658977+00:00"
+},
 {
 "nation": "Kalopia",
 "title": "Died: Michaella Mutopoulou",
