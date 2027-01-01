@@ -86,8 +86,155 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2027-01-01T00:47:54+00:00",
+"full_read": "2027-01-01T08:02:15+00:00",
 "entries": [
+{
+"nation": "Kalopia",
+"title": "Died: Michaella Mutopoulou",
+"lines": [
+"In-game date: December 5783",
+"Καλοπιανός Χειμώνας/Kalopian Winter"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/385",
+"guid": "ptr-f9b3d52836f62872b6265b44",
+"date": "2027-01-01T03:55:17.224742+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Died: Leonidas Stavropoulos",
+"lines": [
+"In-game date: December 5783",
+"{Ενωμένο Κομμουνιστικό Λαϊκό Κόμμα της Καλόπια} United Kalopian Communist People Party"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/1519",
+"guid": "ptr-8d357fb92a85b1314c891e7c",
+"date": "2027-01-01T03:55:17.224742+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Died: Pieter van der Merwe",
+"lines": [
+"In-game date: December 5783",
+"Verenigde Demokratiese Party"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/8/political-figure/1901",
+"guid": "ptr-4e51f86839d4d82b807784ed",
+"date": "2027-01-01T03:55:14.759183+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Bill failed: Bindeborg Government Formation Bill of 5783",
+"lines": [
+"In-game date: December 5783",
+"Proposed by Nationella rättvisepartiet",
+"Seats: 24 yes, 0 no, 51 abstaining",
+"Bill type: regional cabinet",
+"Region: Bindeborg"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/5/legislature/4738",
+"guid": "ptr-c7c680d5aada8fbfd9635870",
+"date": "2027-01-01T03:55:10.808238+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Bill failed: Västermark Government Formation Bill of 5783",
+"lines": [
+"In-game date: December 5783",
+"Proposed by Nationella rättvisepartiet",
+"Seats: 25 yes, 0 no, 50 abstaining",
+"Bill type: regional cabinet",
+"Region: Västermark"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/5/legislature/4743",
+"guid": "ptr-befa1717f1b820cd932ce89c",
+"date": "2027-01-01T03:55:10.808238+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Bill failed: Norrmanland Government Formation Bill of 5783",
+"lines": [
+"In-game date: December 5783",
+"Proposed by Nationella rättvisepartiet",
+"Seats: 44 yes, 0 no, 91 abstaining",
+"Bill type: regional cabinet",
+"Region: Norrmanland"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/5/legislature/4739",
+"guid": "ptr-bacc1dfe4bfb4297abe304e9",
+"date": "2027-01-01T03:55:10.808238+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Bill failed: Långbotten Government Formation Bill of 5783",
+"lines": [
+"In-game date: December 5783",
+"Proposed by Nationella rättvisepartiet",
+"Seats: 29 yes, 0 no, 76 abstaining",
+"Bill type: regional cabinet",
+"Region: Långbotten"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/5/legislature/4741",
+"guid": "ptr-8c82fe6ac98ea856ac4e7cbd",
+"date": "2027-01-01T03:55:10.808238+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Bill failed: Law on the Revision of Provincial Symbols for General Standardization",
+"lines": [
+"In-game date: December 5783",
+"Proposed by Nationella rättvisepartiet",
+"Seats: 90 yes, 0 no, 185 abstaining",
+"Bill type: constitutional"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/5/legislature/4684",
+"guid": "ptr-62233cf6ea079ab45aef6d8c",
+"date": "2027-01-01T03:55:10.808238+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Bill failed: Norrdovland Government Formation Bill of 5783",
+"lines": [
+"In-game date: December 5783",
+"Proposed by Nationella rättvisepartiet",
+"Seats: 26 yes, 0 no, 79 abstaining",
+"Bill type: regional cabinet",
+"Region: Norrdovland"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/5/legislature/4742",
+"guid": "ptr-1787b697be29acf4fbdd07c2",
+"date": "2027-01-01T03:55:10.808238+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Died: Sheela Kissack",
+"lines": [
+"In-game date: December 5783",
+"People's Party"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/1/political-figure/1576",
+"guid": "ptr-16120f3d6f27648dc36d5e06",
+"date": "2027-01-01T03:55:02.390822+00:00"
+},
 {
 "nation": "Dundorf",
 "title": "Judith Schilling took office as Bundesminister (Federal Minister) of Science, Research and Technology",
