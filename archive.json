@@ -86,8 +86,333 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2026-12-31T19:05:11+00:00",
+"full_read": "2027-01-01T00:47:54+00:00",
 "entries": [
+{
+"nation": "Dundorf",
+"title": "Judith Schilling took office as Bundesminister (Federal Minister) of Science, Research and Technology",
+"lines": [
+"In-game date: November 5783",
+"Party: Dundorfs Sozialdemokratische Partei"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government/365",
+"guid": "ptr-8eb9f4a189e5047a6577f740",
+"date": "2026-12-31T21:22:08.596124+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Party dissolved: Vår utpost",
+"lines": [
+"In-game date: November 5783",
+"Vår utpost dissolved."
+],
+"category": "Party dissolved",
+"section": "parties",
+"link": "https://ptr.zanz2.dev/nation/5/party/268",
+"guid": "ptr-24cad350dd2522168fbe267b",
+"date": "2026-12-31T21:21:32.874678+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Joined joint list: Mouvement progressiste pour Rildanor",
+"lines": [
+"In-game date: November 5783",
+"Union Federale Radicale has joined this joint list."
+],
+"category": "Joined joint list",
+"section": "parties",
+"link": "https://ptr.zanz2.dev/nation/3/list/32",
+"guid": "ptr-d781a265915065ff6ea6be9b",
+"date": "2026-12-31T21:21:11.577163+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Joint list dissolved: Force démocrate indépendante",
+"lines": [
+"In-game date: November 5783",
+"This joint list has been dissolved."
+],
+"category": "Joint list dissolved",
+"section": "parties",
+"link": "https://ptr.zanz2.dev/nation/3/list/31",
+"guid": "ptr-00ce72be469fc612a6d2e9fd",
+"date": "2026-12-31T21:02:21.092535+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Left joint list: Force démocrate indépendante",
+"lines": [
+"In-game date: November 5783",
+"Union Federale Radicale has left this joint list."
+],
+"category": "Left joint list",
+"section": "parties",
+"link": "https://ptr.zanz2.dev/nation/3/list/31",
+"guid": "ptr-aafd92e8e4e541acf63b6617",
+"date": "2026-12-31T21:02:21.092500+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Party dissolved: International Communist Party of Beluzia",
+"lines": [
+"In-game date: November 5783",
+"International Communist Party of Beluzia dissolved."
+],
+"category": "Party dissolved",
+"section": "parties",
+"link": "https://ptr.zanz2.dev/nation/1/party/328",
+"guid": "ptr-5c601adff54815c24940c347",
+"date": "2026-12-31T20:46:35.820323+00:00"
+},
+{
+"nation": "Narikaton and Darnussia",
+"title": "Died: Anna-Sofie von Baumann",
+"lines": [
+"In-game date: November 5783",
+"Demokratische Partei | Democratische Partij"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/13/political-figure/612",
+"guid": "ptr-4cf6161cd2702a0a1f055ca0",
+"date": "2026-12-31T19:55:32.745832+00:00"
+},
+{
+"nation": "Hulstria and Gao-Soto",
+"title": "Died: Anna-Sofie von Baumann",
+"lines": [
+"In-game date: November 5783",
+"Demokratische Partei | Democratische Partij"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/4/political-figure/612",
+"guid": "ptr-05f2d5a9f39518dfad3535f7",
+"date": "2026-12-31T19:55:32.745832+00:00"
+},
+{
+"nation": "Kimlien",
+"title": "Bill passed: Penal and Juridical Dignity Act",
+"lines": [
+"In-game date: November 5783",
+"Proposed by Đảng Cộng Đồng Đại (Great Community Party)",
+"Seats: 258 yes, 164 no, 78 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/15/legislature/4772",
+"guid": "ptr-0a7d8b343d3e79c8e1d377e3",
+"date": "2026-12-31T19:55:27.276355+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Died: Grigoris Tsakonas",
+"lines": [
+"In-game date: November 5783",
+"Για τη Ζωή, την Ανθρωπότητα και την Ελευθερία - For Life, Humanity and Freedom"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/2276",
+"guid": "ptr-ec82b439b08b139700770a5b",
+"date": "2026-12-31T19:55:24.913423+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Died: Andreas Pulelis",
+"lines": [
+"In-game date: November 5783",
+"Ανεξάρτητοι Καλοπικός Κόμμα (Independent Kalopian Party)"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/3219",
+"guid": "ptr-6ae0006f41414108eb5668a3",
+"date": "2026-12-31T19:55:24.913423+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Bill failed: Wet op winsdeling",
+"lines": [
+"In-game date: November 5783",
+"Proposed by Groenparty",
+"Seats: 0 yes, 182 no, 18 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/8/legislature/4777",
+"guid": "ptr-9c0ef9f2b60fe570fec88f51",
+"date": "2026-12-31T19:55:23.777920+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Bill passed: Wet op Hernubare Energie en Regeringsbeheer",
+"lines": [
+"In-game date: November 5783",
+"Proposed by Groenparty",
+"Seats: 100 yes, 82 no, 18 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/8/legislature/4776",
+"guid": "ptr-31de2614ca162be4f6418ff4",
+"date": "2026-12-31T19:55:23.777920+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Bill passed: 08.5783 Exchange Rate Regulation",
+"lines": [
+"In-game date: November 5783",
+"Proposed by Cezaridemokratoj",
+"Seats: 75 yes, 0 no, 0 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/12/legislature/4773",
+"guid": "ptr-31d5d14fcef2c12aecbb39e5",
+"date": "2026-12-31T19:55:17.309201+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Died: Madeleine Charpentier",
+"lines": [
+"In-game date: November 5783",
+"Parti constitutionnaliste"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/3/political-figure/1225",
+"guid": "ptr-1b34042504afe62c1c4ea8f3",
+"date": "2026-12-31T19:55:16.390286+00:00"
+},
+{
+"nation": "Hulstria and Gao-Soto",
+"title": "Bill failed: Gesetz zum Schutz der nationalen Landwirtschaft | 国家農業保護法",
+"lines": [
+"In-game date: November 5783",
+"Proposed by Landvolkspartei | 農村党",
+"Seats: 189 yes, 219 no, 67 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/4/legislature/4766",
+"guid": "ptr-d5cdb1b8e83bc7093d09eeeb",
+"date": "2026-12-31T19:55:11.033507+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Died: Malou Therkildsen",
+"lines": [
+"In-game date: November 5783",
+"Popular Movement for Revitalisation • Folkrörelsen för Förnyelse"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/5/political-figure/2038",
+"guid": "ptr-e6a160f2a77cd17568c192a3",
+"date": "2026-12-31T19:55:10.516644+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bill passed: Charlotte II",
+"lines": [
+"In-game date: November 5783",
+"Proposed by Agrar Demokratische Union",
+"Seats: 104 yes, 81 no, 0 abstaining",
+"Bill type: regional cabinet",
+"Region: Oderveld"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4780",
+"guid": "ptr-f01e70c297d7a0a1ac0081a3",
+"date": "2026-12-31T19:55:02.560233+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Regional executive runoffs",
+"lines": [
+"In-game date: November 5783",
+"4 regional executives elected."
+],
+"category": "Regional executive runoff",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/6/elections/775/executives",
+"guid": "ptr-ee3357c1b032d7e4d9b269b1",
+"date": "2026-12-31T19:55:02.560233+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Died: Marlene Wagner",
+"lines": [
+"In-game date: November 5783",
+"Dundorfs Sozialdemokratische Partei",
+"Cause of death: Went Scuba Diving off the coast of Ikradon without enough oxygen"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/3229",
+"guid": "ptr-d647e7d676fc4837de2174f6",
+"date": "2026-12-31T19:55:02.560233+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Bill passed: Foreign Aid Reduction Act",
+"lines": [
+"In-game date: November 5783",
+"Proposed by Beluzian Popular Front (Front Pobbleagh Belooishagh)",
+"Seats: 335 yes, 103 no, 11 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/1/legislature/4765",
+"guid": "ptr-a3ebe4ed3c7bc8091e2183ce",
+"date": "2026-12-31T19:55:02.554810+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Bill passed: Crossdressing Act",
+"lines": [
+"In-game date: November 5783",
+"Proposed by Beluzian Popular Front (Front Pobbleagh Belooishagh)",
+"Seats: 237 yes, 201 no, 11 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/1/legislature/4767",
+"guid": "ptr-9a342d777aa2442afa6b6304",
+"date": "2026-12-31T19:55:02.554810+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Bill passed: Police Devolution Act",
+"lines": [
+"In-game date: November 5783",
+"Proposed by Beluzian Popular Front (Front Pobbleagh Belooishagh)",
+"Seats: 237 yes, 201 no, 11 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/1/legislature/4764",
+"guid": "ptr-9297df5cdc18f9317ca840a3",
+"date": "2026-12-31T19:55:02.554810+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Bill passed: Abortion Limitation Act",
+"lines": [
+"In-game date: November 5783",
+"Proposed by Beluzian Popular Front (Front Pobbleagh Belooishagh)",
+"Seats: 237 yes, 201 no, 11 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/1/legislature/4770",
+"guid": "ptr-017323d27fb6fcadc904b5d5",
+"date": "2026-12-31T19:55:02.554810+00:00"
+},
 {
 "nation": "Rildanor",
 "title": "Left joint list: Rildanor se Réveille!",
