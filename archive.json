@@ -86,8 +86,183 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2027-01-02T02:57:00+00:00",
+"full_read": "2027-01-02T10:09:40+00:00",
 "entries": [
+{
+"nation": "Dundorf",
+"title": "Matter of confidence declared: Bildungsreform I",
+"lines": [
+"In-game date: March 5784",
+"Tielbeeke Government declared this bill a matter of confidence — it must fail"
+],
+"category": "Matter of confidence declared",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/legislature/4809",
+"guid": "ptr-15cf8d964b460d08aa6af862",
+"date": "2027-01-02T09:27:41.946337+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Bruno Bauer was named Minister of Community and Family Affairs in Muzelstein",
+"lines": [
+"In-game date: March 5784",
+"Party: Dundorfischer Bürgerbund"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=43&cabinet=377",
+"guid": "ptr-7d927f390890213336ad1c71",
+"date": "2027-01-02T08:19:45.224706+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Julius Klotz was named Minister of Education, Science and Culture in Muzelstein",
+"lines": [
+"In-game date: March 5784",
+"Party: Dundorfischer Bürgerbund"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=43&cabinet=377",
+"guid": "ptr-7269f0149569ac0f86f0f0fc",
+"date": "2027-01-02T08:17:34.697225+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Hermine Kasner was named Minister of Infrastructure, Energy and Transport in Muzelstein",
+"lines": [
+"In-game date: March 5784",
+"Party: Dundorfischer Bürgerbund"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=43&cabinet=377",
+"guid": "ptr-1b74e4f5d6733c7a249a77df",
+"date": "2027-01-02T08:17:33.647621+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Rita Radisch was named Minister of Interior and Relations with the Federal Government in Muzelstein",
+"lines": [
+"In-game date: March 5784",
+"Party: Dundorfischer Bürgerbund"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=43&cabinet=377",
+"guid": "ptr-855fb281b1ac42ef6c5db2f8",
+"date": "2027-01-02T08:17:32.469520+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Gerhard Reuter was named Minister of Justice and Consumer Protection in Oderveld",
+"lines": [
+"In-game date: March 5784",
+"Party: Dundorfischer Bürgerbund"
+],
+"category": "Minister named",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=38&cabinet=372",
+"guid": "ptr-5c8f889a3f920825a3a85bc5",
+"date": "2027-01-02T08:17:28.112871+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Formateur designated: Sentrale Eenheids Kollektief",
+"lines": [
+"In-game date: March 5784",
+"Designated to form government by Sophie Vanderwild",
+"Party: Sentrale Eenheids Kollektief"
+],
+"category": "Formateur designated",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/8/party/182",
+"guid": "ptr-7e0083eb646d19eeb94cc749",
+"date": "2027-01-02T04:38:42.240782+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Died: Cindy Dumont",
+"lines": [
+"In-game date: March 5784",
+"Parti Progressiste Conservateur"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/3/political-figure/4319",
+"guid": "ptr-514a55e7963e485b7e6946a3",
+"date": "2027-01-02T03:55:20.419327+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Bill failed: Constitutional Motion on the Equalization of the Regions",
+"lines": [
+"In-game date: March 5784",
+"Proposed by Nationella rättvisepartiet",
+"Seats: 90 yes, 24 no, 161 abstaining",
+"Bill type: constitutional"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/5/legislature/4793",
+"guid": "ptr-280fe291f54589c5a38784f0",
+"date": "2027-01-02T03:55:18.675112+00:00"
+},
+{
+"nation": "Zardugal",
+"title": "Died: Vilhelmina Pipo",
+"lines": [
+"In-game date: March 5784",
+"Frakcio Socireformista"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/12/political-figure/2421",
+"guid": "ptr-5780dc4ce71ef8e024a3781d",
+"date": "2027-01-02T03:55:12.407310+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Regional executive elections",
+"lines": [
+"In-game date: March 5784",
+"2 runoffs in May 5784."
+],
+"category": "Regional executive election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/8/elections/789/executives",
+"guid": "ptr-d4d4e78efa5382bad423af4f",
+"date": "2027-01-02T03:55:02.526088+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Election #14",
+"lines": [
+"In-game date: March 5784",
+"401 seats contested",
+"Turnout: 70.6%",
+"Parties: 6",
+"Largest party: Sentrale Eenheids Kollektief, 137 of 401 seats (64 short of a majority)"
+],
+"category": "Election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/8/elections/789",
+"guid": "ptr-86117232f82ad8fda4db767a",
+"date": "2027-01-02T03:55:02.526088+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Assembly election: Regional assembly elections",
+"lines": [
+"In-game date: March 5784",
+"2 assemblies elected"
+],
+"category": "Assembly election",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/8/elections/790/assemblies",
+"guid": "ptr-07818ea3301277ca2b8b962c",
+"date": "2027-01-02T03:55:02.526088+00:00"
+},
 {
 "nation": "Kimlien",
 "title": "Đặng Sinh was named Bộ trưởng (Minister) of Nông nghiệp và Phát triển nông thôn (Agriculture and Rural Development)",
