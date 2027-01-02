@@ -86,8 +86,101 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2027-01-02T10:09:40+00:00",
+"full_read": "2027-01-02T16:57:07+00:00",
 "entries": [
+{
+"nation": "Zardugal",
+"title": "Died: Otelo Orbrodisto",
+"lines": [
+"In-game date: April 5784",
+"Vereinigte Volkspartei | Verenigde Volkspartij"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/12/political-figure/2420",
+"guid": "ptr-cbebee8caf1bb9ad2142dbf0",
+"date": "2027-01-02T11:55:21.860935+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Died: Alexandre Chantillon",
+"lines": [
+"In-game date: April 5784",
+"Élan de Rildanor"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/3/political-figure/1384",
+"guid": "ptr-af69209ee14eb8716509a5b8",
+"date": "2027-01-02T11:55:19.274694+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Died: Mathieu Léger",
+"lines": [
+"In-game date: April 5784",
+"Parti Progressiste Conservateur"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/3/political-figure/2003",
+"guid": "ptr-0a0e0308eaf73bb05fdf0c2c",
+"date": "2027-01-02T11:55:19.274694+00:00"
+},
+{
+"nation": "Kalopia",
+"title": "Died: Panagiotis Vassiliou",
+"lines": [
+"In-game date: April 5784",
+"Νέοι Δημοκρατικοί! (New Democrats!)"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/2/political-figure/2321",
+"guid": "ptr-ce3c89ce768835f499569eec",
+"date": "2027-01-02T11:55:16.845838+00:00"
+},
+{
+"nation": "Beluzia",
+"title": "Died: Herman Gawe DeRossania",
+"lines": [
+"In-game date: April 5784",
+"The Rossanian League (Yn Cho-cheshaght Rossaanagh)"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/1/political-figure/434",
+"guid": "ptr-6ceab3cb75f4b7b7edb73527",
+"date": "2027-01-02T11:55:02.895398+00:00"
+},
+{
+"nation": "Hulstria and Gao-Soto",
+"title": "Bill passed: Gesetz zur bundesstaatlichen Finanzierung von Schwangerschaftsabbrüchen | 中絶に対する連邦資金の拠出に関する法案",
+"lines": [
+"In-game date: April 5784",
+"Proposed by Hulsterreichische Volksunion",
+"Seats: 219 yes, 189 no, 67 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/4/legislature/4794",
+"guid": "ptr-9e048c4eb63c131833b13248",
+"date": "2027-01-02T11:55:02.774288+00:00"
+},
+{
+"nation": "Hulstria and Gao-Soto",
+"title": "Bill passed: Gesetz zur Regulierung von Telefongebühren | 電話料金を規制する法律",
+"lines": [
+"In-game date: April 5784",
+"Proposed by Hulsterreichische Volksunion",
+"Seats: 322 yes, 86 no, 67 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/4/legislature/4792",
+"guid": "ptr-344d9d10db3b0c26fc876fb4",
+"date": "2027-01-02T11:55:02.774288+00:00"
+},
 {
 "nation": "Dundorf",
 "title": "Matter of confidence declared: Bildungsreform I",
@@ -2473,7 +2566,7 @@
 "title": "Ko Zin was named ဝန်ကြီး (Minister) of Navy",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Minister named",
 "section": "government",
@@ -2486,7 +2579,7 @@
 "title": "Ko Zin was named ဝန်ကြီး (Minister) of Defence of the Republic",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Minister named",
 "section": "government",
@@ -2499,7 +2592,7 @@
 "title": "Bo Bo Myat was named ဝန်ကြီး (Minister) of Education, Culture and Youth",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Minister named",
 "section": "government",
@@ -2512,7 +2605,7 @@
 "title": "Ko Zin was named ဝန်ကြီး (Minister) of Peace, Demobilisation and the Reintegration of Former Combatants",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Minister named",
 "section": "government",
@@ -2525,7 +2618,7 @@
 "title": "Thiri Phyu Hsu was named ဝန်ကြီး (Minister) of Constitutional Affairs, Justice and Fundamental Liberties",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Minister named",
 "section": "government",
@@ -2538,7 +2631,7 @@
 "title": "Thiri Phyu Hsu was named ဝန်ကြီး (Minister) of Democratisation, National Reconciliation and Popular Consultation",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Minister named",
 "section": "government",
@@ -2551,7 +2644,7 @@
 "title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Defence of the Republic",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
@@ -2564,7 +2657,7 @@
 "title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Peace, Demobilisation and the Reintegration of Former Combatants",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
@@ -2577,7 +2670,7 @@
 "title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Navy",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
@@ -2590,7 +2683,7 @@
 "title": "Rafee Radi took office as ဝန်ကြီး (Minister) of Scientific Research and Technical Development",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
@@ -2603,7 +2696,7 @@
 "title": "Kaysone Sypaseuth took office as ဝန်ကြီး (Minister) of Popular Works, Posts and Communications",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
@@ -2616,7 +2709,7 @@
 "title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Education, Culture and Youth",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
@@ -2629,7 +2722,7 @@
 "title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Constitutional Affairs, Justice and Fundamental Liberties",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
@@ -2642,7 +2735,7 @@
 "title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Democratisation, National Reconciliation and Popular Consultation",
 "lines": [
 "In-game date: May 5783",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
@@ -4192,7 +4285,8 @@
 "In-game date: February 5783",
 "Proposed by Coalition of Concerned Citizens – Manifesto of Concern Group",
 "Seats: 63 yes, 45 no, 0 abstaining",
-"Bill type: cabinet"
+"Bill type: cabinet",
+"Confidence partners: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Bill passed",
 "section": "bills",
@@ -5889,7 +5983,7 @@
 "title": "Kaysone Sypaseuth was named ဝန်ကြီး (Minister) of Popular Works, Posts and Communications",
 "lines": [
 "In-game date: March 5780",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Minister named",
 "section": "government",
@@ -5902,7 +5996,7 @@
 "title": "Aye Win was named ဝန်ကြီး (Minister) of Commerce, Cooperatives and State Enterprises",
 "lines": [
 "In-game date: March 5780",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Minister named",
 "section": "government",
@@ -5915,7 +6009,7 @@
 "title": "Bo Bo Myat was named ဝန်ကြီး (Minister) of Public Sanitation and Human Dignity",
 "lines": [
 "In-game date: March 5780",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Minister named",
 "section": "government",
@@ -12381,7 +12475,7 @@
 "title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Public Sanitation and Human Dignity",
 "lines": [
 "In-game date: March 5780",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
@@ -12394,7 +12488,7 @@
 "title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Commerce, Cooperatives and State Enterprises",
 "lines": [
 "In-game date: March 5780",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
@@ -12407,7 +12501,7 @@
 "title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Popular Works, Posts and Communications",
 "lines": [
 "In-game date: March 5780",
-"Party: Coalition of Concerned Citizens – Manifesto of Concern Group"
+"Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
 ],
 "category": "Took office",
 "section": "government",
