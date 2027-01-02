@@ -86,8 +86,235 @@
 "continent": "Majatra"
 }
 ],
-"full_read": "2027-01-02T16:57:07+00:00",
+"full_read": "2027-01-02T21:32:12+00:00",
 "entries": [
+{
+"nation": "Dundorf",
+"title": "Retired: Jaqueline Renner",
+"lines": [
+"In-game date: May 5784",
+"Agrar Demokratische Union"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/7174",
+"guid": "ptr-c6e732eba0642ba2318cde6a",
+"date": "2027-01-02T20:22:14.058834+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Retired: Dr.jur. Stephan Winitz",
+"lines": [
+"In-game date: May 5784",
+"Agrar Demokratische Union"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/1552",
+"guid": "ptr-a4d5e04fbf39919020e83b00",
+"date": "2027-01-02T20:22:05.868026+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Retired: Siegmund \"Sigi\" Kaltwasser",
+"lines": [
+"In-game date: May 5784",
+"Agrar Demokratische Union"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/8331",
+"guid": "ptr-09973992a91a9cf5dd4822ea",
+"date": "2027-01-02T20:19:25.603110+00:00"
+},
+{
+"nation": "Davostag",
+"title": "Retired: Åsmund Östen Scavenius-Bonde",
+"lines": [
+"In-game date: May 5784",
+"Agrar Demokratische Union"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/5/political-figure/1102",
+"guid": "ptr-23f0a094a379c7b673066c50",
+"date": "2027-01-02T20:18:48.791433+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Retired: Bartholomäus \"Bart\" Röß",
+"lines": [
+"In-game date: May 5784",
+"Agrar Demokratische Union"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/2527",
+"guid": "ptr-26359a46102554dd6ae7014c",
+"date": "2027-01-02T20:18:36.730088+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Ernst Vogelwaide took office as Minister of Education, Science and Culture in Oderveld",
+"lines": [
+"In-game date: May 5784",
+"Party: Agrar Demokratische Union"
+],
+"category": "Took office",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/6/government?region=38&cabinet=372",
+"guid": "ptr-b8c6791b30a5ccca39a43595",
+"date": "2027-01-02T20:17:27.973305+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Died: Hansgeorg Rondin",
+"lines": [
+"In-game date: May 5784",
+"Agrar Demokratische Union",
+"Cause of death: stroke"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/8375",
+"guid": "ptr-66e92e6a63403f80c4573323",
+"date": "2027-01-02T20:17:15.890098+00:00"
+},
+{
+"nation": "Dundorf",
+"title": "Retired: Anne Scholtz",
+"lines": [
+"In-game date: May 5784",
+"Agrar Demokratische Union"
+],
+"category": "Retired",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/6/political-figure/7178",
+"guid": "ptr-259e8eaf13cb3d13ab830d1e",
+"date": "2027-01-02T20:16:18.699256+00:00"
+},
+{
+"nation": "Rildanor",
+"title": "Died: Roch Galopin",
+"lines": [
+"In-game date: May 5784",
+"Parti Progressiste Conservateur"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/3/political-figure/2015",
+"guid": "ptr-1d7bc827f97cc90f09b00efc",
+"date": "2027-01-02T19:55:26.788937+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Bill passed: Pension Security and Individual Savings Act, 5784",
+"lines": [
+"In-game date: May 5784",
+"Proposed by Republican Party",
+"Seats: 294 yes, 0 no, 141 abstaining"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/17/legislature/4805",
+"guid": "ptr-37cc734acbcec51994ef16ee",
+"date": "2027-01-02T19:55:19.696505+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Bill failed: Small Business and Enterprise Development Act, 5784",
+"lines": [
+"In-game date: May 5784",
+"Proposed by Republican Party",
+"Seats: 133 yes, 161 no, 141 abstaining"
+],
+"category": "Bill failed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/17/legislature/4800",
+"guid": "ptr-2bbae3fd92f165bbd9b233bd",
+"date": "2027-01-02T19:55:19.696505+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Died: Altus Van Den Berg",
+"lines": [
+"In-game date: May 5784",
+"Nasionale Front"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/8/political-figure/1657",
+"guid": "ptr-d4ce8519ce4b8d00b90b0e17",
+"date": "2027-01-02T19:55:15.559486+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Regional executive runoffs",
+"lines": [
+"In-game date: May 5784",
+"2 regional executives elected."
+],
+"category": "Regional executive runoff",
+"section": "elections",
+"link": "https://ptr.zanz2.dev/nation/8/elections/789/executives",
+"guid": "ptr-b69a24bddd50a4bb1e5c9103",
+"date": "2027-01-02T19:55:15.559486+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Died: Jonnie Botha",
+"lines": [
+"In-game date: May 5784",
+"Sosiaal-Liberale Alliansie"
+],
+"category": "Died",
+"section": "people",
+"link": "https://ptr.zanz2.dev/nation/8/political-figure/1669",
+"guid": "ptr-9c478975622c8eb10cff99c7",
+"date": "2027-01-02T19:55:15.559486+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Bill passed: LPS-SVP-SEK Coalition",
+"lines": [
+"In-game date: May 5784",
+"Proposed by Sentrale Eenheids Kollektief",
+"Seats: 230 yes, 50 no, 121 abstaining",
+"Bill type: cabinet"
+],
+"category": "Bill passed",
+"section": "bills",
+"link": "https://ptr.zanz2.dev/nation/8/legislature/4808",
+"guid": "ptr-6360606f24893daa92e39948",
+"date": "2027-01-02T19:55:15.559486+00:00"
+},
+{
+"nation": "Saridan",
+"title": "Frieda Sickel was designated Adjunk-premier",
+"lines": [
+"In-game date: May 5784",
+"Fourth Kloosterboer Government",
+"Party: Liberale Partij van Saridan"
+],
+"category": "Deputy designated",
+"section": "government",
+"link": "https://ptr.zanz2.dev/nation/8/government/381",
+"guid": "ptr-563021c57050b0e47a57d0d6",
+"date": "2027-01-02T19:55:15.559486+00:00"
+},
+{
+"nation": "Lodamun",
+"title": "Party dissolved: Progessive Party of Lodamun",
+"lines": [
+"In-game date: April 5784",
+"Progessive Party of Lodamun dissolved."
+],
+"category": "Party dissolved",
+"section": "parties",
+"link": "https://ptr.zanz2.dev/nation/17/party/297",
+"guid": "ptr-07b5d3aa097f666b08bbe9d3",
+"date": "2027-01-02T17:03:19.518981+00:00"
+},
 {
 "nation": "Zardugal",
 "title": "Died: Otelo Orbrodisto",
@@ -2641,7 +2868,7 @@
 },
 {
 "nation": "Yerrawa",
-"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Defence of the Republic",
+"title": "CCC-DSLPPR took office as ဝန်ကြီး (Minister) of Defence of the Republic",
 "lines": [
 "In-game date: May 5783",
 "Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
@@ -2654,7 +2881,7 @@
 },
 {
 "nation": "Yerrawa",
-"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Peace, Demobilisation and the Reintegration of Former Combatants",
+"title": "CCC-DSLPPR took office as ဝန်ကြီး (Minister) of Peace, Demobilisation and the Reintegration of Former Combatants",
 "lines": [
 "In-game date: May 5783",
 "Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
@@ -2667,7 +2894,7 @@
 },
 {
 "nation": "Yerrawa",
-"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Navy",
+"title": "CCC-DSLPPR took office as ဝန်ကြီး (Minister) of Navy",
 "lines": [
 "In-game date: May 5783",
 "Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
@@ -2706,7 +2933,7 @@
 },
 {
 "nation": "Yerrawa",
-"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Education, Culture and Youth",
+"title": "CCC-DSLPPR took office as ဝန်ကြီး (Minister) of Education, Culture and Youth",
 "lines": [
 "In-game date: May 5783",
 "Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
@@ -2719,7 +2946,7 @@
 },
 {
 "nation": "Yerrawa",
-"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Constitutional Affairs, Justice and Fundamental Liberties",
+"title": "CCC-DSLPPR took office as ဝန်ကြီး (Minister) of Constitutional Affairs, Justice and Fundamental Liberties",
 "lines": [
 "In-game date: May 5783",
 "Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
@@ -2732,7 +2959,7 @@
 },
 {
 "nation": "Yerrawa",
-"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Democratisation, National Reconciliation and Popular Consultation",
+"title": "CCC-DSLPPR took office as ဝန်ကြီး (Minister) of Democratisation, National Reconciliation and Popular Consultation",
 "lines": [
 "In-game date: May 5783",
 "Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
@@ -12472,7 +12699,7 @@
 },
 {
 "nation": "Yerrawa",
-"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Public Sanitation and Human Dignity",
+"title": "CCC-DSLPPR took office as ဝန်ကြီး (Minister) of Public Sanitation and Human Dignity",
 "lines": [
 "In-game date: March 5780",
 "Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
@@ -12485,7 +12712,7 @@
 },
 {
 "nation": "Yerrawa",
-"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Commerce, Cooperatives and State Enterprises",
+"title": "CCC-DSLPPR took office as ဝန်ကြီး (Minister) of Commerce, Cooperatives and State Enterprises",
 "lines": [
 "In-game date: March 5780",
 "Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
@@ -12498,7 +12725,7 @@
 },
 {
 "nation": "Yerrawa",
-"title": "CCC-MCG took office as ဝန်ကြီး (Minister) of Popular Works, Posts and Communications",
+"title": "CCC-DSLPPR took office as ဝန်ကြီး (Minister) of Popular Works, Posts and Communications",
 "lines": [
 "In-game date: March 5780",
 "Party: Coalition of Concerned Citizens – Democratic-Socialist-Liberal People's Party of Reconstruction"
